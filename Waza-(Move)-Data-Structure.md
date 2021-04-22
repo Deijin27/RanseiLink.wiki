@@ -6,7 +6,12 @@ It is a list of fixed length (0x24 bytes) blocks, each containing the data of a 
 
 Figuring out what everything means is work in progress.
 
-See the enums code for the values connected to various things.
+Relevant enums:
+
+- [Move](https://github.com/Deijin27/RanseiLink/blob/master/Core/Enums/MoveId.cs)
+- [Movement Flags](https://github.com/Deijin27/RanseiLink/blob/master/Core/Enums/MoveFlags.cs)
+- [Effect](https://github.com/Deijin27/RanseiLink/blob/master/Core/Enums/MoveEffectId.cs)
+- [Range](https://github.com/Deijin27/RanseiLink/blob/master/Core/Enums/MoveRangeId.cs)
 
 The following is the bits of each segment in reversed order, with known values color coded. 
 
