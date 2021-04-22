@@ -6,7 +6,15 @@ It is a list of fixed length (0x30 bytes) blocks, each containing the data of a 
 
 Figuring out what everything means is work in progress.
 
-See the enums code for the values connected to various things.
+Relevant enums:
+
+- [Pokemon](https://github.com/Deijin27/RanseiLink/blob/master/Core/Enums/PokemonId.cs)
+- [Type](https://github.com/Deijin27/RanseiLink/blob/master/Core/Enums/TypeId.cs)
+- [Ability](https://github.com/Deijin27/RanseiLink/blob/master/Core/Enums/AbilityId.cs)
+- [Move](https://github.com/Deijin27/RanseiLink/blob/master/Core/Enums/MoveId.cs)
+- [Item](https://github.com/Deijin27/RanseiLink/blob/master/Core/Enums/ItemId.cs)
+- [Warrior Gender](https://github.com/Deijin27/RanseiLink/blob/master/Core/Enums/GenderId.cs)
+- [Location](https://github.com/Deijin27/RanseiLink/blob/master/Core/Enums/AbilityId.cs)
 
 The following is the bits of each segment in reversed order, with known values color coded. 
 
