@@ -8,7 +8,7 @@ You can view help for using lua scripts with
 
 `dotnet RanseiConsole.dll lua help`
 
-But as a brief rundown, you have access to the following globals:
+But as a brief rundown, you have access to the following:
 
 - service (an IDataService, with the ability to retrieve and save data)
 - enums (provides you with the ids pokemon, moves, etc. These refer to the things that are in that position in the original game, not necessarily what you have put there through edits)
