@@ -9,7 +9,7 @@ Figuring out what everything means is work in progress.
 Relevant enums:
 
 - [Move](https://github.com/Deijin27/RanseiLink/blob/master/Core/Enums/MoveId.cs)
-- [Movement Flags](https://github.com/Deijin27/RanseiLink/blob/master/Core/Enums/MoveFlags.cs)
+- [Movement Flags](https://github.com/Deijin27/RanseiLink/blob/master/Core/Enums/MoveMovementFlags.cs)
 - [Effect](https://github.com/Deijin27/RanseiLink/blob/master/Core/Enums/MoveEffectId.cs)
 - [Range](https://github.com/Deijin27/RanseiLink/blob/master/Core/Enums/MoveRangeId.cs)
 
