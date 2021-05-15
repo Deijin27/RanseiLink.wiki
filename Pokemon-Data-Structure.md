@@ -18,4 +18,30 @@ Relevant enums:
 
 The following is the bits of each segment in reversed order, with known values color coded. 
 
-![](https://i.imgur.com/UYsx8E3.png)
+![](https://i.imgur.com/Ylac75p.png)
+
+## Encounterable Flag Explanation
+
+Bit flag at an offset determined by:
+
+`shift = locationId * 3 + (requiresLevel2 ? 1 : 0)`
+
+requiresLevel2 refers to the fact that they can only be encountered if the initial encounter area at that location is level 2.
+
+First few as example:
+
+```
+   -- aurora
+0: Igglybuff, Starly, Staravia, Bidoof, Bibarel, Meowth, Persian, Minccino, Cinccino,  
+1: Wooper, Igglybuff, Jigglypuff, Starly, Staravia, Bidoof, Bibarel, Meowth, Persian, Minccino, Cinccino, Munchlax, Snorlax, 
+2:   --ignis
+3: Zubat, Bidoof, Charmander, Charmeleon, Tepig, Pignite, Darumaka, Larvesta,
+4: Litwick, Lampent, Charmander, Charmeleon, Chimchar, Monferno, Tepig, Pignite, Darumaka, Larvesta,  
+5:  --fontaine
+6: Magikarp, Gyarados, Wooper, Bibarel, Spheal, Piplup, Prinplup, 
+7: Magikarp, Gyarados, Wooper, Quagsire, Bibarel, Oshawott, Dewott, Piplup, Prinplup,
+8: --violight
+9: Pichu, Pikachu, Shinx, Mareep, Flaaffy, Joltik, Galvantula, 
+10: Pichu, Pikachu, Shinx, Luxio, Mareep, Flaaffy, Blitzle, Zebstrika, Joltik, Galvantula, 
+```
+
