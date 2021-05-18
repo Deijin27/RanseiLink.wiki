@@ -18,7 +18,11 @@ Relevant enums:
 
 The following is the bits of each segment in reversed order, with known values color coded. 
 
-![](https://i.imgur.com/Ylac75p.png)
+![](https://i.imgur.com/Jyexa87.png)
+
+## Name Explanation
+
+From testing, name seems to be terminated at the first 0x00 byte. If no 0x00 is encountered, there seems to be a length cap of 17 bytes, which can extend into unrelated data.
 
 ## Encounterable Flag Explanation
 
