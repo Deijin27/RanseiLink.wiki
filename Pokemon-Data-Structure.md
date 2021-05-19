@@ -14,7 +14,7 @@ Relevant enums:
 - [Move](https://github.com/Deijin27/RanseiLink/blob/master/Core/Enums/MoveId.cs)
 - [Item](https://github.com/Deijin27/RanseiLink/blob/master/Core/Enums/ItemId.cs)
 - [Warrior Gender](https://github.com/Deijin27/RanseiLink/blob/master/Core/Enums/GenderId.cs)
-- [Location](https://github.com/Deijin27/RanseiLink/blob/master/Core/Enums/LocationId.cs)
+- [Kingdom](https://github.com/Deijin27/RanseiLink/blob/master/Core/Enums/KingdomId.cs)
 
 The following is the bits of each segment in reversed order, with known values color coded. 
 
