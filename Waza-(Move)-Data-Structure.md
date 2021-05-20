@@ -15,4 +15,6 @@ Relevant enums:
 
 The following is the bits of each segment in reversed order, with known values color coded. 
 
+(Movement Flags wrong for one move: quick attack; also, they are confirmed to not work through in-game testing. Is it unused data and the movement information is somewhere else?)
+
 ![](https://i.imgur.com/g2ypsA3.png)
