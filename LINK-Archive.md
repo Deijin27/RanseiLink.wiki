@@ -1,6 +1,6 @@
 # LINK Archive
 
-The Link Archive is an archive format used in Pokemon Conquest (I assume it was made for this game as the word LINK is possibly a reference to the game). It seems to be made to group data of an image. They tend to contain some of the Nintendo standard file formats:
+The Link Archive is an archive format used in Pokemon Conquest (I assume it was made for this game as the word LINK is possibly a reference to the game). It seems to be made to group data of an image. Usually has the file extension G2GR. They tend to contain some of the Nintendo standard file formats:
 
 - RNAN (Nintendo Animation Resource)
 - RGCN (Nintendo Character Graphic)
