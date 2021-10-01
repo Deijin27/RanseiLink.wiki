@@ -20,7 +20,7 @@ create a mod with
 
 when you're done you can write to the rom file with
 
-`dotnet RanseiConsole.dll commit mod "C:\path\to\rom.nds"
+`dotnet RanseiConsole.dll commit mod "C:\path\to\rom.nds"`
 
 ## Change Ability
 
