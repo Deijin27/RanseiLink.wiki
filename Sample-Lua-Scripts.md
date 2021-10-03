@@ -8,7 +8,7 @@ As a brief rundown, you have access to the following:
 
 - service (an [IDataService](https://github.com/Deijin27/RanseiLink/blob/master/Core/Services/IDataService.cs), a collection of services with the ability to retrieve and save data)
 - [enums](https://github.com/Deijin27/RanseiLink/tree/master/Core/Enums) (provides you with the ids pokemon, moves, etc.)
-- lists of all enum items (under then name: <name>s e.g. PokemonId -> PokemonIds)
+- lists of all enum items (under then name: \<name\>s e.g. PokemonId -> PokemonIds)
 
 To start with scripting you need to first select or create a mod via the console. You can view your currently selected mod with
 
