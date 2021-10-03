@@ -30,7 +30,7 @@ The following script will change umbreon's ability to blaze
 local id = PokemonId.Umbreon
 local umbreon = service.Pokemon:Retrieve(id)
 umbreon.Ability1 = AbilityId.Blaze
-service:Save(id, umbreon)
+service.Pokemon:Save(id, umbreon)
 ```
 
 all the services follow a similar pattern of `Retrieve` and `Save`
