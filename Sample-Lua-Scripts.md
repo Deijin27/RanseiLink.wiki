@@ -73,3 +73,46 @@ for index, id in ipairs(MoveIds) do
     moveService:Save(id, move)
 end
 ```
+
+## Output what pokemon are currently encounterable in each location
+
+This produces a reverse grouping of the IsEncounterable property of a pokemon.
+
+```
+local pokemonService = using(service.Pokemon:Disposable())
+
+local encounterableTable = {}
+
+-- iterator for values of an array table so we don't have to use ipairs every time
+function values(tbl)
+    local i = 0
+    return function()
+        i = i + 1
+        return tbl[i]
+    end
+end
+
+for kingdom_id in values(KingdomIds) do
+    encounterableTable[kingdom_id] = {default={}, lv2={}}
+end
+
+for pokemon_id in values(PokemonIds) do
+    local pokemon = pokemonService:Retrieve(pokemon_id)
+    for kingdom_id in values(KingdomIds) do
+        if (pokemon:GetEncounterable(kingdom_id, false)) then
+            table.insert(encounterableTable[kingdom_id].default, pokemon_id:ToString())
+        end
+        if (pokemon:GetEncounterable(kingdom_id, true)) then
+            table.insert(encounterableTable[kingdom_id].lv2, pokemon_id:ToString())
+        end
+    end
+end
+
+-- do values(KingdomIds) plus the first line rather than pairs(encounterableTable) to preserve KingdomId order
+for kingdom_id in values(KingdomIds) do
+    local encounterableForKingdom = encounterableTable[kingdom_id]
+    print(kingdom_id:ToString() .. ":")
+    print("    Default Area : " .. table.concat(encounterableForKingdom.default, ", "))
+    print("    Lv2 Area     : " .. table.concat(encounterableForKingdom.lv2, ", "))
+end
+```
