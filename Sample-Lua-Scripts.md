@@ -26,7 +26,7 @@ when you're done you can write to the rom file with
 
 The following script will change umbreon's ability to blaze
 
-```
+```lua
 local id = PokemonId.Umbreon
 local umbreon = service.Pokemon:Retrieve(id)
 umbreon.Ability1 = AbilityId.Blaze
@@ -37,7 +37,7 @@ all the services follow a similar pattern of `Retrieve` and `Save`
 
 ## Swap Atk with Def for all pokemon
 
-```
+```lua
 local pokemonService = using(service.Pokemon:Disposable())
 
 for index, id in ipairs(PokemonIds) do
@@ -56,7 +56,7 @@ The PokemonIds are just a lua table of all the ids, thus you can enumerate it wi
 
 To randomize the type of all moves, we first need a random choice function
 
-```
+```lua
 function randomChoice(items)
     return items[math.random(#items)]
 end
@@ -64,7 +64,7 @@ end
 
 then we can go through each move and set it to a random type
 
-```
+```lua
 local moveService = using(service.Move:Disposable())
 
 for index, id in ipairs(MoveIds) do
@@ -78,7 +78,7 @@ end
 
 This produces a reverse grouping of the IsEncounterable property of a pokemon.
 
-```
+```lua
 local pokemonService = using(service.Pokemon:Disposable())
 
 local encounterableTable = {}
