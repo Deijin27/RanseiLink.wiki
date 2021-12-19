@@ -4,7 +4,8 @@ RanseiLink 3.0 adds grid editing for data.
 
 Here are some useful tips for editing:
 
-- Drag column or row headers to resize them
+- Drag the edges of column or row headers to resize them
+- Drag the centre of column headers to change their order
 - Click on a column header to sort by that column. Click a second time to do a descending sort
 
 ![speciality column in sorting state](https://i.imgur.com/6eoCnPF.png)
