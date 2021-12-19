@@ -2,7 +2,7 @@
 
 RanseiConsole supports scripting using Lua. You can run a lua script by:
 
-`dotnet RanseiConsole.dll lua "C:\path\to\script.lua"`
+`dotnet RanseiLink.Console.dll lua "C:\path\to\script.lua"`
 
 As a brief rundown, you have access to the following:
 
@@ -12,15 +12,15 @@ As a brief rundown, you have access to the following:
 
 To start with scripting you need to first select or create a mod via the console. You can view your currently selected mod with
 
-`dotnet RanseiConsole.dll current mod`
+`dotnet RanseiLink.Console.dll current mod`
 
 create a mod with
 
-`dotnet RanseiConsole.dll create mod "C:\path\to\rom.nds" --name MyMod --author Mia`
+`dotnet RanseiLink.Console.dll create mod "C:\path\to\rom.nds" --name MyMod --author Mia`
 
 when you're done you can write to the rom file with
 
-`dotnet RanseiConsole.dll commit mod "C:\path\to\rom.nds"`
+`dotnet RanseiLink.Console.dll commit mod "C:\path\to\rom.nds"`
 
 ## Change Ability
 
