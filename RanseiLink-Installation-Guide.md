@@ -1,3 +1,5 @@
+Applys to v3.0 and v3.1.
+
 1. Go to https://github.com/Deijin27/RanseiLink/releases 
 2. At the top of the list you should see RanseiLink 3.0 release. On that tab expand the "Assets" drop down.
 3. Click on the file called `RanseiLink-3.0.zip` to download
