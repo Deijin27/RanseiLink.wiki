@@ -50,6 +50,7 @@ stl unpack "C:\somewhere\StlBushouCITex.dat" "C:\somewhere\StlBushouCITexInfo.da
 > Just add `--tiled` to the end of the command if it's tiled.
 
 The exported folder should contain all the pngs of the images.
+You may see blank images, these are placeholders, you can replace them with actual images if you like; if you do you will need to remember to insert the modified info file created in step 4.
 
 ## 3. Editing the images
 
