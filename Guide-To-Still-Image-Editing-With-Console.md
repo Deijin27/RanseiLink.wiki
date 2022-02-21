@@ -1,3 +1,5 @@
+***Editing is not supported in console yet. To edit images use https://github.com/Deijin27/RanseiLink/releases/tag/v4.0-beta***
+
 This is a walkthrough of editing images of the "graphics/still" folder using RanseiLink console.
 
 It assumes you already have .NET 6.0 installed.  
