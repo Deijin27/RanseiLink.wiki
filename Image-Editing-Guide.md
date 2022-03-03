@@ -5,7 +5,7 @@ To get started we will have a tutorial for editing a single warrior image. Then 
 
 This section we will modify the sprite of the player to have a luscious moustache:
 
-Showing the final result
+![](https://i.imgur.com/bkXocPJ.png)
 
 First, if not already, you will need to populate the default sprites in ranseilink
 
