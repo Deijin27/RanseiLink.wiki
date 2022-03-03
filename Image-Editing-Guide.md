@@ -21,7 +21,7 @@ Here you see the default warrior sprites. At the top right is the dimensions of 
 
 Right click on an image and see a context menu with 3 actions:
 - **Import Override**: import an image to replace the image. This includes some automated features 1. optional resize image, 2. required palette simplification if the image you provide uses more colors than is allowed for this image type
-- **Revert to Default***: removes an override you have previously set, reverting back to the default image
+- **Revert to Default**: removes an override you have previously set, reverting back to the default image
 - **Export Image**: export the current image in this slot to a folder of your choice
 
 I am going to export the image of male player and draw a splendid moustache
