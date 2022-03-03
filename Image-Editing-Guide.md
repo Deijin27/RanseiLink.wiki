@@ -30,7 +30,7 @@ I am going to export the image of male player and draw a splendid moustache
 
 ***¡PERFECTO!***
 
-Now in ranseilink I right click on the image I want to replace and in the file picker choose the file I want to replace it with. If you have added additional colours it will trigger the palette simplifier. This will automatically reduce the colors of an image while changing it minimally. For most images there are 256 allowed colors, so the difference will not be noticable.
+Now in ranseilink I right click on the image I want to replace and click 'Import Override', then in the file picker choose the file I want to replace it with. If you have added additional colours it will trigger the palette simplifier. This will automatically reduce the colors of an image while changing it minimally. For most images there are 256 allowed colors, so the difference will not be noticable.
 
 Now you will see your image in the list:
 
