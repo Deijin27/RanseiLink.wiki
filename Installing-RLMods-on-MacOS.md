@@ -13,6 +13,8 @@ https://github.com/Deijin27/RanseiLink/releases
 
 From the assets list you want do download the one called `RanseiLink-Console-X.X.zip`
 
+![image](https://user-images.githubusercontent.com/40903783/163281057-71f8cdf7-2be4-4bb4-8273-ef39403f562c.png)
+
 Then unzip the downloaded file.
 
 ## How to use RanseiLink-Console
