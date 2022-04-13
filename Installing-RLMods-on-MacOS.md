@@ -20,7 +20,7 @@ Then unzip the downloaded file.
 This is a console application, meaning you use it via a terminal window
 
 1. Open a [terminal window](https://support.apple.com/en-gb/guide/terminal/apd5265185d-f365-44cb-8b09-71a064a42125/mac)
-2. In the terminal window, navigated to the folder that contains the app files (specifically, RanseiLink-Console.dll). If the unzipped folder is on desktop, you would write the command and hit enter:  
+2. In the terminal window, navigate to the folder that contains the app files (specifically, RanseiLink-Console.dll). If the unzipped folder is on desktop, you would write the command and hit enter:  
 `cd ~/Desktop/RanseiLink-Console-4.0`
 
 3. Try a couple of tests to make sure you've navigate to the right location:
