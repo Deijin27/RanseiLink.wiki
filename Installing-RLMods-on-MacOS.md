@@ -8,8 +8,8 @@ https://dotnet.microsoft.com/en-us/download/dotnet/6.0
 
 ## Download RanseiLink-Console
 
-You can find the latest release here:
-https://github.com/Deijin27/RanseiLink/releases
+You can find the latest release here:  
+[![GitHub release (latest by date)](https://img.shields.io/github/v/release/Deijin27/RanseiLink)](https://github.com/Deijin27/RanseiLink/releases/latest) 
 
 From the assets list you want do download the one called `RanseiLink-Console-X.X.zip`
 
