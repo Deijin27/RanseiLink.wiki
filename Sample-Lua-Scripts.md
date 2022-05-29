@@ -27,8 +27,7 @@ when you're done you can write to the rom file with
 The following script will change umbreon's ability to blaze
 
 ```lua
-local id = PokemonId.Umbreon
-local umbreon = service.Pokemon:Retrieve(id)
+local umbreon = service.Pokemon:Retrieve(5)
 umbreon.Ability1 = AbilityId.Blaze
 service.Pokemon:Save()
 ```
