@@ -1,6 +1,6 @@
 
 1. First to install .net6 if not already. go to https://dotnet.microsoft.com/en-us/download/dotnet/6.0
-1. Download and install the .net 6.0.4 ***DESKTOP RUNTIME*** x64 (***specifically 6.0.4 is important as it's confirmed working, and versions above probably also will work***, versions below this will probably not work, 6.0.1 is broken for example)
+1. Download and install the .net 6.0.5 ***DESKTOP RUNTIME*** x64 (***specifically 6.0.5 is important as it's confirmed working, and versions above probably also will work***, versions below this will probably not work, 6.0.1 is broken for example, below 6.0.5 means tooltips will not work correctly)
 ![image](https://user-images.githubusercontent.com/40903783/164981697-fc37181e-415f-47c0-89f8-beed88d39658.png)
 1. Now to get ranseilink. Go to [![GitHub release (latest by date)](https://img.shields.io/github/v/release/Deijin27/RanseiLink)](https://github.com/Deijin27/RanseiLink/releases/latest) 
 1. Expand the "Assets" drop down.
