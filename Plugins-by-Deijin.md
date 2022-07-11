@@ -11,3 +11,11 @@ When you rename/delete these files, the game cannot find them so loads in a kind
 This sandbox state is useful for testing since you can challenge ignis, in whatever battle config you assign to ignis, immediately without watching any cutscenes or tutorials.
 
 The people over at the Ransei Region Discord have also made use of this for competitive battling. They edit the pokemon, teams, and maps, then run an action replay code that gives you control over the opposing team.
+
+## Softlock Checker Plugin
+
+This takes your mod and generates a report of known softlock causes it finds, plus a bit more useful information. Examples of things it will spot:
+- Inability to complete tutorial
+- Move animations that softlocks
+- Scenario pokemon with abilities that dont match their 3 possibilities, which cases a softlock in mystery springs.
+- Max link of 0 between an warrior and their starter scenario pokemon
