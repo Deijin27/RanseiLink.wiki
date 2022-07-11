@@ -24,6 +24,14 @@ This has a few things where you often want to set a lot of values to the same th
 - Set all IVs at once
 - Set all scenario pokemon initial links at once (optionionally for a specific scenario)
 
+## Partial Transfer Plugin
+
+This allows you to transfer specific parts of a mod to another easily. For example, you may want to copy only changes to text from one mod to another.
+
+## Randomizer Plugin
+
+This randomizes a mod. There is a guide for how to use it [here](https://github.com/Deijin27/RanseiLink/wiki/Randomizer-Guide). It's easy to cause early game softlocks when randomizing pokemon conquest, so this has lots of checks in place to try to prevent all that we know of.
+
 ## Softlock Checker Plugin
 
 This takes your mod and generates a report of known softlock causes it finds, plus a bit more useful information. Examples of things it will spot:
@@ -32,6 +40,6 @@ This takes your mod and generates a report of known softlock causes it finds, pl
 - Scenario pokemon with abilities that dont match their 3 possibilities, which cases a softlock in mystery springs.
 - Max link of 0 between an warrior and their starter scenario pokemon
 
-## Randomizer Plugin
+## Sprite Sheet Splitter
 
-This randomizes a mod. There is a guide for how to use it [here](https://github.com/Deijin27/RanseiLink/wiki/Randomizer-Guide). It's easy to cause early game softlocks when randomizing pokemon conquest, so this has lots of checks in place to try to prevent all that we know of.
+This is a tool to split a pokemon sprite sheet into it's constituent sprites. May be useful for some depending on how you design your custom pokemon sprites. You can learn about sprite editing with ranseilink [here](https://github.com/Deijin27/RanseiLink/wiki/Image-Editing-Guide).
