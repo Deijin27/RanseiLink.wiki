@@ -2,6 +2,10 @@
 
 RanseiLink supports plugins. This page explains each of the ones written by Deijin. Currently the latests versions of these are included with a ranseilink release as of the date of release. But these plugins are updated independently, thus you can be sure you have the latest ones from here: https://drive.google.com/drive/folders/1LQDr4OF5MiOdRu1AFNIN9P7eaCQLHSA_?usp=sharing
 
+## Changelist Plugin
+
+Provide this plugin with an unchanged mod, and your mod. This runs a check over most things and generates a list of thibgs your mod has changed. This is useful to look through to spot any unintentional changes.
+
 ## Disable Events Plugin
 
 Pokémon Conquest's story runs on an event system. These events are defined in two files in the game's data. 
