@@ -19,3 +19,7 @@ This takes your mod and generates a report of known softlock causes it finds, pl
 - Move animations that softlocks
 - Scenario pokemon with abilities that dont match their 3 possibilities, which cases a softlock in mystery springs.
 - Max link of 0 between an warrior and their starter scenario pokemon
+
+## Randomizer Plugin
+
+This randomizes a mod. There is a guide for how to use it [here](https://github.com/Deijin27/RanseiLink/wiki/Randomizer-Guide). It's easy to cause early game softlocks when randomizing pokemon conquest, so this has lots of checks in place to try to prevent all that we know of.
