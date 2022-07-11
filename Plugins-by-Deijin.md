@@ -4,7 +4,7 @@ RanseiLink supports plugins. This page explains each of the ones written by Deij
 
 ## Changelist Plugin
 
-Provide this plugin with an unchanged mod, and your mod. This runs a check over most things and generates a list of thibgs your mod has changed. This is useful to look through to spot any unintentional changes.
+Provide this plugin with an unchanged mod, and your mod. This runs a check over most things and generates a list of things your mod has changed. This is useful to look through to spot any unintentional changes.
 
 ## Disable Events Plugin
 
@@ -15,6 +15,14 @@ When you rename/delete these files, the game cannot find them so loads in a kind
 This sandbox state is useful for testing since you can challenge ignis, in whatever battle config you assign to ignis, immediately without watching any cutscenes or tutorials.
 
 The people over at the Ransei Region Discord have also made use of this for competitive battling. They edit the pokemon, teams, and maps, then run an action replay code that gives you control over the opposing team.
+
+## Mass Action Plugin
+
+This has a few things where you often want to set a lot of values to the same thing at once.
+- Set all max-links at once
+- Set all warrior capacities at once
+- Set all IVs at once
+- Set all scenario pokemon initial links at once (optionionally for a specific scenario)
 
 ## Softlock Checker Plugin
 
