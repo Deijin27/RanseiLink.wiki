@@ -4,7 +4,9 @@ RanseiLink supports plugins. This page explains each of the ones written by Deij
 
 ## Changelist Plugin
 
-Provide this plugin with an unchanged mod, and your mod. This runs a check over most things and generates a list of things your mod has changed. This is useful to look through to spot any unintentional changes.
+Provide this plugin with an unchanged mod, and your mod. This runs a check over most things and generates a list of things your mod has changed. This is useful to look through to remember everything you changed, and spot any unintentional changes. 
+
+The output is either XML or TSV. XML is easy to read if you open it in an editor with syntax highlighting, notepad++ for example. And TSV is a spreadsheet format; it can be opened in a spreadsheet editor such as google sheets.
 
 ## Disable Events Plugin
 
