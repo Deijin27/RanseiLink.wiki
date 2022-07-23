@@ -30,6 +30,8 @@ This has a few things where you often want to set a lot of values to the same th
 
 This allows you to transfer specific parts of a mod to another easily. For example, you may want to copy only changes to text from one mod to another.
 
+There is the option of whether to transfer names. If unchecked, the names of pokemon, moves, items etc. will be preserved in the rom you are transferring to, but all other data will be transferred from the source mod.
+
 ## Randomizer Plugin
 
 This randomizes a mod. There is a guide for how to use it [here](https://github.com/Deijin27/RanseiLink/wiki/Randomizer-Guide). It's easy to cause early game softlocks when randomizing pokemon conquest, so this has lots of checks in place to try to prevent all that we know of.
