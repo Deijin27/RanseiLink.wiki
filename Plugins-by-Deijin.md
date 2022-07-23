@@ -36,6 +36,18 @@ There is the option of whether to transfer names. If unchecked, the names of pok
 
 This randomizes a mod. There is a guide for how to use it [here](https://github.com/Deijin27/RanseiLink/wiki/Randomizer-Guide). It's easy to cause early game softlocks when randomizing pokemon conquest, so this has lots of checks in place to try to prevent all that we know of.
 
+You can currently randomize:
+- Warrior's Pokemon
+- Pokemon's Abilities
+- Pokemon's Types
+- Pokemon's Moves
+- Move animations
+- Warrior Skills
+- Warriors
+- Battle Maps
+- Battle Background Colors
+- Pokemon's Stats
+
 ## Softlock Checker Plugin
 
 This takes your mod and generates a report of known softlock causes it finds, plus a bit more useful information. Examples of things it will spot:
