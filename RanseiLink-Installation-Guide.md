@@ -1,3 +1,6 @@
+[Complementary Video Tutorial](https://youtu.be/T2x-zzHFAho)
+
+---
 
 1. First to install .net6 if not already. go to https://dotnet.microsoft.com/en-us/download/dotnet/6.0
 1. Download and install the ***.NET 6.0.5+ DESKTOP RUNTIME*** x64 (***specifically 6.0.5 or above is important as there is bugs in lower versions*** e.g. 6.0.2 or below has compatibility issues, 6.0.4 or below means tooltips will not work correctly)
