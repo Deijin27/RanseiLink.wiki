@@ -42,7 +42,7 @@ See the extracted textures:
 
 ## 4. Edit the textures
 
-Edit the textures as you wish, keep in mind you have palette count limits. In maps they use 256 color palettes for non-transparent images, and they use A3I5 for transparent images (32 colors, with 8-bit alpha channel stored per-pixel as opposed to in the palette).
+Edit the textures as you wish, keep in mind you have palette count limits. In maps they use 256 color palettes for non-transparent images, and they use A3I5 for transparent images (32 colors, with 3-bit alpha channel stored per-pixel as opposed to in the palette).
 
 The command `simplify palette <imagePath> <maxColors>` may help you simplify the image.
 
