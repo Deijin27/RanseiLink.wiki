@@ -4,11 +4,11 @@ Now I'll quickly recap the first few steps as they're mostly just repeats from t
 1. Click the "Populate Graphics Defaults"
 2. Open up the sprites tab and go to "Pokemon Battle Models"
 
-Now you have access to every battle sprite and can import/export sprites of your choosing. However, do keep in mind that at the moment we can only replace Pokemon, so whatever you choose to add someone must be removed. 
+Now you have access to every battle sprite and can import/export sprites of your choosing. However, do keep in mind that at the moment we can only replace Pokemon, so whatever you choose to add will result in someone being removed. 
 
 Also understand in this process we will be attempting to copy the Conquest style. The proportions will match that of Conquest which Pokemon look like Chibi. 
 
-Alright enough setup and exposition, let's begin with the creation process.
+Alright enough exposition, let's begin with the creation process.
 
 ### **Step 1**
 
