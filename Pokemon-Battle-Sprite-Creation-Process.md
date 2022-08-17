@@ -109,6 +109,8 @@ Don't forget to repeat all the steps when making a back sprite as well! Now sinc
 
 ![image](https://user-images.githubusercontent.com/93561114/185227531-c8222d74-8884-4332-9f5b-a03e2eeef06d.png)
 
+Guide made by - **Snap**
+
 
 
 
