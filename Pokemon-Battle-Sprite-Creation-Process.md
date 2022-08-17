@@ -1,4 +1,4 @@
-So you've gone through the [Image Editing Guide](https://github.com/Deijin27/RanseiLink/wiki/Image-Editing-Guide), understand the basics, and now want to make a custom battle sprite. Whether that be a palette swap, a Pokemon not in Conquest, or something else entirely, this guide will teach you how to sprite creation process works.
+So you've gone through the [Image Editing Guide](https://github.com/Deijin27/RanseiLink/wiki/Image-Editing-Guide), understand the basics, and now want to make a custom battle sprite. Whether that be a palette swap, a Pokemon not in Conquest, or something else entirely, this guide will teach you how the sprite creation process works.
 
 Now I'll quickly recap the first few steps as they're mostly just repeats from the [Image Editing Guide](https://github.com/Deijin27/RanseiLink/wiki/Image-Editing-Guide).
 1. Click the "Populate Graphics Defaults"
