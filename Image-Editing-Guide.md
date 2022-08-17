@@ -76,6 +76,10 @@ The second thing to note is the different amounts of images for different pokemo
 
 What tells the game what to expect in these is stored in the pokemon data, but we don't fully understand this yet, so there is the limitation at the moment that you must ***make sure to replace a pokemon battle sprite with one with the same number of sprites of each animation***.
 
+Here is a guide to sprite creation if you'd like to add in your own custom sprites.
+
+[Pokemon Battle Sprite Creation Process](https://github.com/Deijin27/RanseiLink/wiki/Pokemon-Battle-Sprite-Creation-Process)
+
 ### Sprite sheet splitter plugin
 
 A plugin that may be useful to you is the 'Sprite Sheet Splitter' plugin. To use it:
