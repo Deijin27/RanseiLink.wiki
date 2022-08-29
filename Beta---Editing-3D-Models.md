@@ -1,0 +1,84 @@
+This guide shows you how to retexture a battle map model using RanseiLink-Console-5.0-Beta
+
+I will export, modify, and reinsert the aurora map for this guide.
+
+## Using RanseiLink Console
+
+This is just one way to use the console app. In command prompt.
+
+Go to the folder containing the exe. Type `cmd` into the top bar and hit enter, this will open a command prompt in this directory.
+
+<img src="https://user-images.githubusercontent.com/40903783/185904671-ffbf90dd-212d-42d7-88d6-1313934541c3.png" height=500/>
+
+Then to run a command type in the console `RanseiLink.Console <the command>`. e.g.
+
+![image](https://user-images.githubusercontent.com/40903783/185905528-862c76f9-d00a-4545-8a35-f1732c1fce54.png)
+
+## 1. With whatever tool you like, extract the map PAC file.
+
+You could use the console command: 
+```
+nds extract file "rom.nds" "graphics/ikusa_map/MAP00_00.pac"
+```
+
+Here I use nitro explorer 2b
+
+<img src="https://user-images.githubusercontent.com/40903783/184533139-b1246eb6-f0b1-40d7-8caf-f91599054687.png" width=300/>
+
+## 2. Unpack the pac archive file
+
+```
+pac unpack "MAP00_00.pac"
+```
+
+See the files
+
+- nsbmd = model and materials  
+- nsbtx = texture and palette
+- nsbta = texture uv animation. not present in all
+- nsbtp = texture pattern animation. not present in all
+- nsbma = material animation. not present in all
+
+## 3. Extract model and textures
+
+Extract by providing the folder containing the nsbmd, nsbtx etc.
+
+```
+nsbmd extract "c:\path\to\folder\containing\files"
+```
+See the extracted model (obj), material library (mtl), and textures (pngs):
+
+<img src="https://user-images.githubusercontent.com/40903783/185901406-6dc3e217-cdc4-4541-b72c-019b656467d9.png" width=500/>
+
+## 4. Edit the textures
+
+The way you import into and export from blender is important, follow these steps carefully.
+
+Launch blender and delete the default objects to have a clear scene:
+
+<img src="https://user-images.githubusercontent.com/40903783/187244225-09f42d49-87f9-4eae-b383-622a672a48e7.png" height=300/>
+
+You can open the obj in blender `File > Import > Wavefront (.obj)`:
+
+![Screenshot (34)](https://user-images.githubusercontent.com/40903783/185902055-292ef18e-22e0-473f-b9a8-3c6c4828bbf0.png)
+
+**THE SETTINGS ARE VERY IMPORTANT**:
+
+<img src="https://user-images.githubusercontent.com/40903783/187245202-80a9f8a4-a05f-493e-adf8-ff2557e9563c.png" height=500/>
+
+Loaded correctly the scene should look like this.
+
+<img src="https://user-images.githubusercontent.com/40903783/187246548-63771143-688d-47f4-8250-0ebd894e3dc2.png" height=400/>
+
+
+And view the textures on the texture paint tab:
+
+![image](https://user-images.githubusercontent.com/40903783/185902568-9731a112-e955-44d7-8551-0610641ca69e.png)
+
+The model is quite big, so it will likely look clipped. You can increase the clipping distance with `View` and turn on the sidebar, then on the `View` tab of the sidebar, increase the clip end.
+
+![image](https://user-images.githubusercontent.com/40903783/185903031-4e371571-0219-4100-a6f8-ce2ee58952d8.png)
+
+Edit the textures as you wish, keep in mind you have palette count limits. In maps they use 256 color palettes for non-transparent images, and they use A3I5 for transparent images (32 colors, with 3-bit alpha channel stored per-pixel as opposed to in the palette).
+
+The command `simplify palette <imagePath> <maxColors>` may help you simplify the image.
