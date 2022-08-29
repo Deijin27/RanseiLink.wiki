@@ -2,6 +2,8 @@ This guide shows you how to retexture a battle map model using RanseiLink-Consol
 
 I will export, modify, and reinsert the aurora map for this guide.
 
+It will help a lot if you have a basic understanding of how [blender](https://www.blender.org/) works.
+
 ## Using RanseiLink Console
 
 This is just one way to use the console app. In command prompt.
@@ -50,7 +52,9 @@ See the extracted model (obj), material library (mtl), and textures (pngs):
 
 <img src="https://user-images.githubusercontent.com/40903783/185901406-6dc3e217-cdc4-4541-b72c-019b656467d9.png" width=500/>
 
-## 4. Edit the textures
+## 4. Edit the model
+
+### Import into blender
 
 The way you import into and export from blender is important, follow these steps carefully.
 
@@ -70,8 +74,7 @@ Loaded correctly the scene should look like this.
 
 <img src="https://user-images.githubusercontent.com/40903783/187246548-63771143-688d-47f4-8250-0ebd894e3dc2.png" height=400/>
 
-
-And view the textures on the texture paint tab:
+View the textures on the texture paint tab:
 
 ![image](https://user-images.githubusercontent.com/40903783/185902568-9731a112-e955-44d7-8551-0610641ca69e.png)
 
@@ -79,6 +82,33 @@ The model is quite big, so it will likely look clipped. You can increase the cli
 
 ![image](https://user-images.githubusercontent.com/40903783/185903031-4e371571-0219-4100-a6f8-ce2ee58952d8.png)
 
-Edit the textures as you wish, keep in mind you have palette count limits. In maps they use 256 color palettes for non-transparent images, and they use A3I5 for transparent images (32 colors, with 3-bit alpha channel stored per-pixel as opposed to in the palette).
+### Editing textures
+
+Edit the textures as you wish, keep in mind you have palette count limits. ATM the importer uses 256 color palettes for everything, and only supports full-transparency, not semi-transparency. This is not set in stone however.
 
 The command `simplify palette <imagePath> <maxColors>` may help you simplify the image.
+
+### Adding an object
+
+I will add a simple cube for this example.
+
+Hit `Shift+A` and select cube to add a cube
+
+![Screenshot (39)](https://user-images.githubusercontent.com/40903783/187248691-3efd95d5-f695-45f7-b735-4dcc7e3ec7c4.png)
+
+It will appear in the scene collection on the right. You can rename it, but remember there is a 16 character limit on names. Scale the cube up using the scale tool. I have named it "polygon17", scaled it up, and moved it to above the water.
+
+![image](https://user-images.githubusercontent.com/40903783/187249534-8ece7b25-a009-4a21-b634-14bd932e9e2d.png)
+
+On the texture paint tab, you should select the cube object, and see in the bottom right it has no material yet. Click "new" to add a material.
+
+![image](https://user-images.githubusercontent.com/40903783/187252196-3674db19-b567-4ed7-9305-b491b6bc236f.png)
+
+Click new and it creates a new material. Rename the material if you like, making sure to stay within the 16 character limit. You can edit diffuse, ambient, specular color, and alpha. 
+
+Next to add a diffuse texture map. There is only one texture map used by all, rather than specific ones for ambient, specular and alpha, so we will just add the diffuse one.
+
+
+
+
+
