@@ -106,7 +106,15 @@ On the texture paint tab, you should select the cube object, and see in the bott
 
 Click new and it creates a new material. Rename the material if you like, making sure to stay within the 16 character limit. You can edit diffuse, ambient, specular color, and alpha. 
 
-Next to add a diffuse texture map. There is only one texture map used by all, rather than specific ones for ambient, specular and alpha, so we will just add the diffuse one.
+Next to add a diffuse texture map. Click in the top left to create a new texture.
+
+![image](https://user-images.githubusercontent.com/40903783/187252853-b0367787-c2ba-4c18-b60d-00e65477c917.png)
+
+Because of how texture width and height are stored, a dimension can only have values: 8, 16, 32, 64, 128, 256, 512, 1024.
+
+I will create a 64x64 texture for the cube. The name must be less than 13 characters because the palettes are stored as <texture_name>_pl so we have 3 less than the normal 16 length name limit.
+
+<img src="https://user-images.githubusercontent.com/40903783/187254321-28aaa5e8-d424-4ffb-a8f8-ba17c6be15fc.png" height=400/>
 
 
 
