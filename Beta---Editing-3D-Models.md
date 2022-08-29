@@ -52,9 +52,7 @@ See the extracted model (obj), material library (mtl), and textures (pngs):
 
 <img src="https://user-images.githubusercontent.com/40903783/185901406-6dc3e217-cdc4-4541-b72c-019b656467d9.png" width=500/>
 
-## 4. Edit the model
-
-### Import into blender
+## 4. Import into blender
 
 The way you import into and export from blender is important, follow these steps carefully.
 
@@ -82,6 +80,10 @@ The model is quite big, so it will likely look clipped. You can increase the cli
 
 ![image](https://user-images.githubusercontent.com/40903783/185903031-4e371571-0219-4100-a6f8-ce2ee58952d8.png)
 
+## 5. Edit the model
+
+I will show you some basic edits, but it is beyond the scope of this tutorial to properly teach you 3D modelling.
+
 ### Editing textures
 
 Edit the textures as you wish, keep in mind you have palette count limits. ATM the importer uses 256 color palettes for everything, and only supports full-transparency, not semi-transparency. This is not set in stone however.
@@ -106,9 +108,11 @@ On the texture paint tab, you should select the cube object, and see in the bott
 
 Click new and it creates a new material. Rename the material if you like, making sure to stay within the 16 character limit. You can edit diffuse, ambient, specular color, and alpha. 
 
-Next to add a diffuse texture map. Click in the top left to create a new texture.
+In the material info, by "Base Color" click the yellow dot and select "Image texture".
 
-![image](https://user-images.githubusercontent.com/40903783/187252853-b0367787-c2ba-4c18-b60d-00e65477c917.png)
+<img src="https://user-images.githubusercontent.com/40903783/187265022-b650c2b0-f186-4858-8592-51ff831a55ca.png" height=400/>
+
+Now you can choose an image from your file system, but we are going to click to create a new image
 
 Because of how texture width and height are stored, a dimension can only have values: 8, 16, 32, 64, 128, 256, 512, 1024.
 
@@ -116,7 +120,20 @@ I will create a 64x64 texture for the cube. The name must be less than 13 charac
 
 <img src="https://user-images.githubusercontent.com/40903783/187254321-28aaa5e8-d424-4ffb-a8f8-ba17c6be15fc.png" height=400/>
 
+Then edit the texture. It has the cube UV map, but you can create a more complex shape and unwrap the UV, but this is just general 3D modelling knowledge that you will need to learn. For now, this is what I have, a cube with a smiley face:
 
+![image](https://user-images.githubusercontent.com/40903783/187267744-a90c6386-4ef4-4833-be54-8739e01e7294.png)
 
+Make sure to save the image `Image > Save`, then we can export the model.
+
+## 6. Export the model
+
+`File > Export > Wavefront (.obj)`
+
+The settings are once again very important. The file name is relevant , make this the name of the map, for me MAP00_00; this is used inside of the nsbmd file, and while I havent tested it yet, it may not work unless it matches the name of the map. At the very least, the 16 character (excluding file extension) name limit applies here too.
+
+<img src="https://user-images.githubusercontent.com/40903783/187269261-77ae2d7f-632c-49d9-8856-567cb937a5de.png" height=600/>
+
+You should see the obj and mtl files appear. The textures will be wherever those files were located originally, and wherever you saved your custom textures too. Be caseful moving the obj file around, since these may be relative paths. You can easily open the mtl file in a text editor and see, and change if necessary.
 
 
