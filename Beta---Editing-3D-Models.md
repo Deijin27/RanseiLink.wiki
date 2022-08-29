@@ -136,4 +136,40 @@ The settings are once again very important. The file name is relevant , make thi
 
 You should see the obj and mtl files appear. The textures will be wherever those files were located originally, and wherever you saved your custom textures too. Be caseful moving the obj file around, since these may be relative paths. You can easily open the mtl file in a text editor and see, and change if necessary.
 
+## 7. Generate the nsbmd and nsbtx
+
+Run command
+
+```
+nsbmd generate "C:\Users\Mia\Desktop\MAP00_00.obj"
+```
+
+You will see the files appear in a folder next to the obj.
+
+## 8. Recreate PAC
+
+The folder should be set up as it is before. For now leave out animations (unless you've only added to an existing model without changing names, then the same nsbta and nsbtp files should work. I will try to make custom texture swap and scroll animations possible in time.
+
+<img src="https://user-images.githubusercontent.com/40903783/187271510-4f17cddc-b7c5-4c1b-8bd2-4357a262ef3c.png" height=200/>
+
+```
+pac pack "c:\path\to\folder"
+```
+The command uses file order, and auto detects the file extensions to decide how to create the pac, so they need to be correct.
+
+## 9. Reinsert the PAC into the rom
+
+Reinsert with tool of your choice, or use command:
+
+```
+nds insert file "rom.nds" "graphics/ikusa_map/MAP00_00.pac" "c:\new\pac\file.pac"
+```
+
+## 10. Hope it worked
+<img src="https://user-images.githubusercontent.com/40903783/187272108-3a5a7dea-b12a-464e-9c36-77ded1cfe55b.png" height=300/>
+
+## Closing notes
+
+The height at which pokemon are placed is stored in the pslm files, these are what you currently edit on the map page. It would of course be extremely tedious to do this manually, so I will in addition to allowing manual tweaking, write some code to automatically generate the height map for you when you import a map model.
+
 
