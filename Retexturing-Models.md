@@ -1,3 +1,7 @@
+**Outdated guide**, see https://github.com/Deijin27/RanseiLink/wiki/Beta---Editing-3D-Models
+
+---
+
 This guide shows you how to retexture a battle map model using RanseiLink-Console-5.0-Beta
 
 ## Using RanseiLink Console
