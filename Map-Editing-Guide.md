@@ -70,6 +70,15 @@ The model is quite big, so it will likely look clipped. You can increase the cli
 
 I will show you some basic edits, but it is beyond the scope of this tutorial to properly teach you 3D modelling.
 
+### Scale and orientation
+
+- The PSLM defined in ranseilink is centered on your 3D model. 
+- One square on the grid in RanseiLink is equivalent to 100x100m in the 3D model.
+- If you assess the elevation map in RanseiLink, you will see that they tend to choose heights in specific steps, multiples of 12.5m.
+- The orientation of the map in RanseiLink corresponds to +X an -Y in the 3D model:
+
+![Screenshot 2022-09-02 194145](https://user-images.githubusercontent.com/40903783/188475228-7ba9e142-6d2d-4a85-b503-27e4f70b27c3.png)
+
 ### Editing textures
 
 Edit the textures as you wish, keep in mind you have palette count limits. ATM the importer uses 256 color palettes for everything, and only supports full-transparency, not semi-transparency. This is not set in stone however.
@@ -111,15 +120,6 @@ Then edit the texture. It has the cube UV map, but you can create a more complex
 ![image](https://user-images.githubusercontent.com/40903783/187267744-a90c6386-4ef4-4833-be54-8739e01e7294.png)
 
 Make sure to save the image `Image > Save`, then we can export the model.
-
-### Scale and orientation
-
-- The PSLM defined in ranseilink is centered on your 3D model. 
-- One square on the grid in RanseiLink is equivalent to 100x100m in the 3D model.
-- If you assess the elevation map in RanseiLink, you will see that they tend to choose heights in specific steps, multiples of 12.5m.
-- The orientation of the map in RanseiLink corresponds to +X an -Y in the 3D model:
-
-![Screenshot 2022-09-02 194145](https://user-images.githubusercontent.com/40903783/188475228-7ba9e142-6d2d-4a85-b503-27e4f70b27c3.png)
 
 ## 4. Exporting from blender
 
