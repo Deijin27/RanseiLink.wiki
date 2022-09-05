@@ -131,6 +131,10 @@ The settings are once again very important.
 
 You should see the obj and mtl files appear. The textures will be wherever those files were located originally, and wherever you saved your custom textures too. Be caseful moving the obj file around, since these may be relative paths. You can easily open the mtl file in a text editor and see, and change if necessary.
 
+You open the .obj in a text editor to confirm things are looking right. If exported with the correct settings, you should see a `g` line for each object in blender: `g polygon0`, `g polygon1` etc.
+
+
+
 
 
 
