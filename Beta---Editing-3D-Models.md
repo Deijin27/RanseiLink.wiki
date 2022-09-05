@@ -1,3 +1,7 @@
+**Outdated guide**, see https://github.com/Deijin27/RanseiLink/wiki/Map-Editing-Guide
+
+---
+
 This guide shows you how to edit a battle map model using RanseiLink-Console-5.0-Beta
 
 I will export, modify, and reinsert the aurora map for this guide.
