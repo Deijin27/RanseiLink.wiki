@@ -20,3 +20,22 @@ You will see multiple export options.
   <dt>OBJ</dt>
   <dd>OBJ is <a href="https://en.wikipedia.org/wiki/Wavefront_.obj_file">Wavefront OBJ</a>. This is a standard format that can be imported and exported from most 3D editors. It will actually export a collection of files all related to the OBJ.</dd>
 </dl>
+
+We will be exporting to OBJ. Once exported you will see a folder like this:
+
+![image](https://user-images.githubusercontent.com/40903783/188470246-11ffa105-6022-4447-83a6-7abaf56ba467.png)
+
+The files you see in this folder:
+
+<dl>
+  <dt>OBJ</dt>
+  <dd>OBJ is <a href="https://en.wikipedia.org/wiki/Wavefront_.obj_file">Wavefront OBJ</a>.</dd>
+  <dt>MTL</dt>
+  <dd>This is a <a href="https://en.wikipedia.org/wiki/Wavefront_.obj_file#Material_template_library">Wavfront Material Template Library</a>. This is a companion file to the OBJ, containing the materials used by model</dd>
+  <dt>PNG</dt>
+  <dd>These are the textures used by materials in the MTL</dd>
+  <dt>NSBTA</dt>
+  <dd>Nitro Sdk Binary Texture Animations: This is nintendo ds's UV animation format, e.g. moving lava. I haven't got an exporter working for these yet, so if you are just adding to an existing model the animations should continue to work, otherwise just omit this file before importing.</dd>
+</dl>
+
+
