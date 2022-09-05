@@ -121,6 +121,16 @@ Make sure to save the image `Image > Save`, then we can export the model.
 
 ![Screenshot 2022-09-02 194145](https://user-images.githubusercontent.com/40903783/188475228-7ba9e142-6d2d-4a85-b503-27e4f70b27c3.png)
 
+## 6. Exporting from blender
+
+`File > Export > Wavefront (.obj)`
+
+The settings are once again very important.
+
+<img src="https://user-images.githubusercontent.com/40903783/187269261-77ae2d7f-632c-49d9-8856-567cb937a5de.png" height=600/>
+
+You should see the obj and mtl files appear. The textures will be wherever those files were located originally, and wherever you saved your custom textures too. Be caseful moving the obj file around, since these may be relative paths. You can easily open the mtl file in a text editor and see, and change if necessary.
+
 
 
 
