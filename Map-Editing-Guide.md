@@ -139,6 +139,8 @@ As mentioned earlier, decide whether you need to include or omit the NSBTA. Then
 
 Back on the map import/export tab in RanseiLink, choose the option `Import 3D Model From OBJ`. Pick the obj, and it will import it. Above it will now say "3D Model is Overwritten: true".
 
+You will also want to modify the PSLM elevation and terrain to match your 3D model on the relevant tabs.
+
 ## 6. Hope it worked
 
 <img src="https://user-images.githubusercontent.com/40903783/187272108-3a5a7dea-b12a-464e-9c36-77ded1cfe55b.png" height=300/>
