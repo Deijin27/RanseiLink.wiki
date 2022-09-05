@@ -121,7 +121,7 @@ Make sure to save the image `Image > Save`, then we can export the model.
 
 ![Screenshot 2022-09-02 194145](https://user-images.githubusercontent.com/40903783/188475228-7ba9e142-6d2d-4a85-b503-27e4f70b27c3.png)
 
-## 6. Exporting from blender
+## 4. Exporting from blender
 
 `File > Export > Wavefront (.obj)`
 
@@ -133,7 +133,7 @@ You should see the obj and mtl files appear. The textures will be wherever those
 
 You open the .obj in a text editor to confirm things are looking right. If exported with the correct settings, you should see a `g` line for each object in blender: `g polygon0`, `g polygon1` etc.
 
-
+## 5. Importing back into RanseiLink.
 
 
 
