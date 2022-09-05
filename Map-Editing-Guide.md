@@ -129,13 +129,15 @@ The settings are once again very important.
 
 <img src="https://user-images.githubusercontent.com/40903783/187269261-77ae2d7f-632c-49d9-8856-567cb937a5de.png" height=600/>
 
-You should see the obj and mtl files appear. The textures will be wherever those files were located originally, and wherever you saved your custom textures too. Be caseful moving the obj file around, since these may be relative paths. You can easily open the mtl file in a text editor and see, and change if necessary.
+You should see the obj and mtl files appear. The textures will be wherever those files were located originally, and wherever you saved your custom textures too. Be careful moving the obj file around, since these may be relative paths. You can easily open the mtl file in a text editor and see, and change if necessary.
 
 You open the .obj in a text editor to confirm things are looking right. If exported with the correct settings, you should see a `g` line for each object in blender: `g polygon0`, `g polygon1` etc.
 
 ## 5. Importing back into RanseiLink.
 
+As mentioned earlier, decide whether you need to include or omit the NSBTA. Then proceed with importing.
 
+Back on the map import/export tab in RanseiLink, choose the option "Import 3D Model From OBJ". Pick the obj, and it will import it. Above it will now say "3D Model is Overwritten: true".
 
 
 
