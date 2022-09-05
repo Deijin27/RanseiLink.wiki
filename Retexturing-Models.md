@@ -1,4 +1,4 @@
-**Outdated guide**, see https://github.com/Deijin27/RanseiLink/wiki/Beta---Editing-3D-Models
+**Outdated guide**, see https://github.com/Deijin27/RanseiLink/wiki/Map-Editing-Guide
 
 ---
 
