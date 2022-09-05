@@ -127,7 +127,7 @@ Make sure to save the image `Image > Save`, then we can export the model.
 
 The settings are once again very important.
 
-"Split by object"
+"Objects as OBJ objects"
 
 You should see the obj and mtl files appear. The textures will be wherever those files were located originally, and wherever you saved your custom textures too. Be careful moving the obj file around, since these may be relative paths. You can easily open the mtl file in a text editor and see, and change if necessary.
 
