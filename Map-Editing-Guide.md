@@ -52,7 +52,7 @@ You can open the obj in blender `File > Import > Wavefront (.obj)`:
 
 **THE SETTINGS ARE VERY IMPORTANT**:
 
-<img src="https://user-images.githubusercontent.com/40903783/187245202-80a9f8a4-a05f-493e-adf8-ff2557e9563c.png" height=500/>
+The default settings should be correct, but make sure it says "split by objects"
 
 Loaded correctly the scene should look like this.
 
