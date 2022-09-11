@@ -71,10 +71,18 @@ The first thing to note is the different animations:
 
 The second thing to note is the different amounts of images for different pokemon.
 - See that leafeon is asymmetrical, so has twice as many of each sprite
-- See that dragonair has double duration attack animation
-- See that lilligant has both asymmetrical sprite, and double duration attack animation
+- See that dragonair has twice as many sprites in it's attack animation
+- See that lilligant has both asymmetrical sprite, and twice as many sprites in it's attack animation
 
-What tells the game what to expect in these is stored in the pokemon data, but we don't fully understand this yet, so there is the limitation at the moment that you must ***make sure to replace a pokemon battle sprite with one with the same number of sprites of each animation***.
+You should make sure these values match the sprite sheet you import.
+
+![image](https://user-images.githubusercontent.com/40903783/189523122-c42e32bc-632a-4c78-915b-57eee1b5beb0.png)
+
+On the pokemon tab you will also see the option to import and export the animations. You can modify these:
+- Work off of a pre-existing one to help understand what texture names to use.
+- You will see two animation libraries in the file. Not sure if the second one is used yet, and the second one is also very stripped down, not sure how they decide which texture to show, or if this is even used, but I've included it just in case.
+- There are two palettes for each pokemon "base_fix_f_pl" and "base_fix_b_pl". It's not actually consistent that they are used for back and front, and it seems the two palettes are always identical anyway, so ranseilink just generates a single palette and duplicates it.
+- I'm working on a [Previewer Application](https://github.com/Deijin27/pkmdl-previewer) to help you preview your sprite sheet and animations.
 
 Here is a guide to sprite creation if you'd like to add in your own custom sprites.
 
