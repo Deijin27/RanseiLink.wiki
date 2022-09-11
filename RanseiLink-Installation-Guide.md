@@ -1,3 +1,7 @@
+***GUIDE NO LONGER APPLICABLE WITH RANSEILINK V5.0 AND ABOVE***
+
+---
+
 [Complementary Video Tutorial](https://youtu.be/T2x-zzHFAho)
 
 ---
