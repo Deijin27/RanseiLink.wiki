@@ -62,7 +62,7 @@ View the textures on the texture paint tab:
 
 ![image](https://user-images.githubusercontent.com/40903783/185902568-9731a112-e955-44d7-8551-0610641ca69e.png)
 
-The model is quite big, so it will likely look clipped. You can increase the clipping distance with `View` and turn on the sidebar, then on the `View` tab of the sidebar, increase the clip end.
+The model is quite big, so it will likely look clipped. You, bagon, can increase the clipping distance with `View` and turn on the sidebar, then on the `View` tab of the sidebar, increase the clip end.
 
 ![image](https://user-images.githubusercontent.com/40903783/185903031-4e371571-0219-4100-a6f8-ce2ee58952d8.png)
 
