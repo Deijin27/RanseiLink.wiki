@@ -6,6 +6,7 @@
 - [Image Editing Guide](https://github.com/Deijin27/RanseiLink/wiki/Image-Editing-Guide): To learn how to edit sprites with RanseiLink, see the image editing guide
 - [Pokemon Battle Sprite Creation Process](https://github.com/Deijin27/RanseiLink/wiki/Pokemon-Battle-Sprite-Creation-Process): By Snap. A guide through their process for creating sprites in the pokemon conquest style
 - [Video Tutorials](https://youtube.com/playlist?list=PLEEF_d2hYUTlP8yE1Iou-JR8-y7Nqn8y9): By WhatAUsernameIHave.
+- [Map Editing Guide](https://github.com/Deijin27/RanseiLink/wiki/Map-Editing-Guide): Learn how to edit the 3D models of pokemon conquest maps
 
 ## Also check out
 
