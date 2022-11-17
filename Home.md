@@ -11,6 +11,7 @@
 ## Also check out
 
 - [Conquest Save File Tools](https://github.com/MathyFurret/conquestsavefiletools): Conquest save editing scripts made by MathyFurret
+- [Conquest Memory Editing](https://github.com/Deijin27/conquest-memory-editing): Scripts to edit the memory of the running game in desmume by Deijin
 - [Ransei Region Discord Server](https://discord.gg/NSCJ4yuRfa): A Discord Server where lots of discussion of pokemon conquest and rom hacks takes place
 
 
