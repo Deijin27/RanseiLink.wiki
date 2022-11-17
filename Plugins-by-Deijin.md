@@ -11,20 +11,30 @@ The output is either XML or TSV. XML is easy to read if you open it in an editor
 <details>
 <summary>Changelog</summary>
 
-### Version 2.3
-- Compatibility update for RanseiLink 5.1
-### Version 2.2
+**Version 2.3**
+
+- Compatibility update for RanseiLink 5.1  
+
+**Version 2.2**
 - Fix broken changelist generation due to certain names now containing spaces.
 - Fix changelist generator incrementing id in wrong place, causing it to not work
-### Version 2.1
+
+**Version 2.1**
+
 - Compatibility update for RanseiLink-4.1
 - Changelist for episodes
-### Version 2.0
+
+**Version 2.0**
+
 - Change name to from “Text Changelist Plugin” to “Changelist Plugin”
 - Support changelists in many types
-### Version 1.1
+
+**Version 1.1**
+
 - Safely handle when different number of messages in a block
-### Version 1.0
+
+**Version 1.0**
+
 - Initial creation
 
 </details>
@@ -42,11 +52,16 @@ The people over at the Ransei Region Discord have also made use of this for comp
 <details>
 <summary>Changelog</summary>
 
-### Version 1.2
+**Version 1.2**
+
 - Fix the completion message being wrong
-### Version 1.1
+
+**Version 1.1**
+
 - Compatibility update with RanseiLink 5.1
-### Version 1.0
+
+**Version 1.0**
+
 - Initial creation
 
 </details>
@@ -62,13 +77,20 @@ This has a few things where you often want to set a lot of values to the same th
 <details>
 <summary>Changelog</summary>
 
-### Version 2.1
+**Version 2.1**
+
 - Compatibility update for RanseiLink-4.1
-### Version 2.0
+
+**Version 2.0**
+
 - Compatibility update for RanseiLink-4.0
-### Version 1.1
+
+**Version 1.1**
+
 - Warrior Capacity
-### Version 1.0
+
+**Version 1.0**
+
 - Initial creation
 - Max link
 - IVs
@@ -85,18 +107,27 @@ There is the option of whether to transfer names. If unchecked, the names of pok
 <details>
 <summary>Changelog</summary>
 
-### Version 3.1
+**Version 3.1**
+
 - Compatibility update for RanseiLink 5.1
-### Version 3.0
+
+**Version 3.0**
+
 - Option to not transfer names
 - Block transferring invalid data between mods of different game codes
-### Version 2.1
+
+**Version 2.1**
+
 - Compatibility update for RanseiLink-4.1
 - Transfer Episode data
-### Version 2.0
+
+**Version 2.0**
+
 - Compatibility update for RanseiLink-4.0
 - Transfer new files used in mods including sprites, maps, battle configs, gimmicks, kingdoms
-### Version 1.0
+
+**Version 1.0**
+
 - Initial creation
 - Transfer all RanseiLink 3.0 supported files between mods
 
@@ -121,37 +152,58 @@ You can currently randomize:
 <details>
 <summary>Changelog</summary>
 
-### Version 3.0
+**Version 3.0**
+
 - Randomise pokemon’s stats
 - Randomise Warrior skills
 - Randomise Battle maps
 - Randomise battle background colours
-### Version 2.1
+
+**Version 2.1**
+
 - Compatibility update for RanseiLink-4.1
-### Version 2.0
+
+**Version 2.0**
+
 - Compatibility update for RanseiLink-4.0
 - Make randomised type not put NoType for Type1
-### Version 1.7
+
+**Version 1.7**
+
 - Separate “Avoid Dummies” option into moves and abilities
-### Version 1.6
+
+**Version 1.6**
+
 - Remove accuracy checks that are unnecessary because moves never miss during the tutorial
 - Add check to make sure oichi doesn’t take out koroku (causes a bugged ‘back’ button)
 - Add movement range checks for other tutorial pokemon (the base game has no <2 range pokemon, so this shouldn’t matter, but just in case someone randomises an edit)
-### Version 1.5
+
+**Version 1.5**  
+
 - Fix certain things (e.g. ability id filtering) lingering between runs of the randomizer because properties of the randomizer class itself were used to store these. Fix moves all code into a separate randomizer class that is created and used in the plugin, making it safe to use properties where necessary.
-### Version 1.4
+
+**Version 1.4**  
+
 - Stop softlock-causing animation from being picked
 - Stop NoAbility from being picked when choosing an ability when scenario pokemon are randomised but abilities aren’t
-### Version 1.3
+
+**Version 1.3**  
+
 - Fix bug of max link raising not applying
 - Randomise what warriors are assigned to scenario warrior slots
 - Randomise move animations
-### Version 1.2
+
+**Version 1.2**  
+
 - Fix softlock minimization only applying if move randomization is selected
 - Improvements to softlock minimization
-### Version 1.1
+
+**Version 1.1**  
+
 - Softlock minimization
-### Version 1.0
+
+**Version 1.0**  
+
 - Initial port of randomizer code into plugin
 
 </details>
@@ -167,20 +219,31 @@ This takes your mod and generates a report of known softlock causes it finds, pl
 <details>
 <summary>Changelog</summary>
 
-### Version 2.3
+**Version 2.3**  
+
 - Compatibility update for RanseiLink 5.1
-### Version 2.2
+
+**Version 2.2**  
+
 - Add check for if a warrior has 0% max link with their scenario pokemon. This isn’t technically a softlock, but it’s still useful information for spotting mistakes.
-### Version 2.1
+
+**Version 2.1**  
+
 - Compatibility update for RanseiLink-4.1
-### Version 2.0
+
+**Version 2.0**  
+
 - Compatibility update for RanseiLink-4.0
 - Fix WaitForInputIdle not working after windows11 notepad update which was leading to the temporary file being deleted before being opened
-### Version 1.1
+
+**Version 1.1**  
+
 - Remove accuracy checks that are unnecessary because moves never miss during the tutorial
 - Add check to make sure oichi doesn’t take out koroku (causes a bugged ‘back’ button)
 - Add movement range checks for other tutorial pokemon than player
-### Version 1.0
+
+**Version 1.0**  
+
 - Initial creation
 - Checks
   - Tutorial can be completed
@@ -196,11 +259,16 @@ This is a tool to split a pokemon sprite sheet into it's constituent sprites. Ma
 <details>
 <summary>Changelog</summary>
 
-### Version 1.2
+**Version 1.2**  
+
 - Compatibility update for RanseiLink 5.1
-### Version 1.1
+
+**Version 1.1**  
+
 - Compatibility update for RanseiLink-4.1
-### Version 1.0
+
+**Version 1.0**  
+
 - Initial creation released at the same time as RanseiLink-4.0
 
 </details>
