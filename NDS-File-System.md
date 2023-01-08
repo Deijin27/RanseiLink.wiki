@@ -32,8 +32,8 @@ Within the entry is the following information
 | --- | --- | --- |
 | 0x00 | Int32 | Start offset of folder contents within Name List relative to start of NameTable |
 | 0x04 | Int16 | Index of first file within folder in File Allocation Table |
-| 0x06 | Byte | Index of parent folder in current table; for root folder this holds the number of entries in the table |
-| 0x07 | Byte | Unknown, always 0xF0 except for root folder where it is 0x00 |
+| 0x06 | Byte/Int16 | Byte Index of parent folder in current table; for root folder this is an int16 which holds the number of entries in the table |
+| 0x07 | Byte | Unknown, always 0xF0 except for root folder where it is part of above |
 
 ### Name List
 
