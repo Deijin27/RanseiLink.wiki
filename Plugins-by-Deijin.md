@@ -166,6 +166,10 @@ You can currently randomize:
 <details>
 <summary>Changelog</summary>
 
+**Version 3.1**
+
+- Fix potential infinite loop
+
 **Version 3.0**
 
 - Randomise pokemon’s stats
