@@ -11,6 +11,12 @@ The output is either XML or TSV. XML is easy to read if you open it in an editor
 <details>
 <summary>Changelog</summary>
 
+**Version 2.4**
+
+- Changelist of Gimmick Range
+- Changelist for Move Range
+- Changelist for Scenario Building
+
 **Version 2.3**
 
 - Compatibility update for RanseiLink 5.1  
@@ -106,6 +112,14 @@ There is the option of whether to transfer names. If unchecked, the names of pok
 
 <details>
 <summary>Changelog</summary>
+
+
+**Version 3.2**
+
+- Transfer Banner
+- Transfer Gimmick Range
+- Transfer Scenario Building
+- Scenario Warrior / Pokemon / Kingdom Merged as one
 
 **Version 3.1**
 
