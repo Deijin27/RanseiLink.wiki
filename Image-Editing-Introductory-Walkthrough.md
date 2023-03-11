@@ -23,7 +23,7 @@ Right click on an image and see a context menu with 3 actions:
 
 I am going to export the image of male player and draw a splendid moustache
 
-![](https://i.imgur.com/O1dnTf4.png)
+<img src="https://i.imgur.com/O1dnTf4.png" width=300/>
 
 ***¡PERFECTO!***
 
@@ -31,7 +31,7 @@ Now in ranseilink I right click on the image I want to replace and click 'Import
 
 Now you will see your image in the list:
 
-![](https://i.imgur.com/vO7r7DI.png")
+<img src="https://i.imgur.com/vO7r7DI.png" width=500/>
 
 Now patch a copy of your original rom with the changes. There is a quick access button for patching in the bottom left of the screen:
 
@@ -39,6 +39,7 @@ Now patch a copy of your original rom with the changes. There is a quick access 
 
 And now load up the rom and see the changes:
 
-![](https://i.imgur.com/bkXocPJ.png)
+
+<img src="https://i.imgur.com/bkXocPJ.png" width=300/>
 
 ***¡EXCELENTE!***
