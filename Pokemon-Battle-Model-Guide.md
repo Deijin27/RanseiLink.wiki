@@ -15,23 +15,56 @@ The second thing to note is the different amounts of images for different pokemo
 - See that dragonair has twice as many sprites in it's attack animation
 - See that lilligant has both asymmetrical sprite, and twice as many sprites in it's attack animation
 
-You should make sure these values match the sprite sheet you import.
+Here is a guide by snap on creating sprites in the pokemon conquest style: [Pokemon Battle Sprite Creation Process](https://github.com/Deijin27/RanseiLink/wiki/Pokemon-Battle-Sprite-Creation-Process)
 
-![image](https://user-images.githubusercontent.com/40903783/189523122-c42e32bc-632a-4c78-915b-57eee1b5beb0.png)
+## Asymmetry and Animations
 
-On the pokemon tab you will also see the option to import and export the animations. You can modify these:
+### Creating
+
+When creating a sprite sheet, you should match your sprite to one of the 4 possibilities mentioned above
+
+1. Regular
+2. Asymmetrical Only
+3. Long-Attack Only
+4. Both Asymmetrical, and Long-Attack
+
+[Previewer Application](https://github.com/Deijin27/pkmdl-previewer) to help you preview your sprite sheet and animations.
+
+### Importing
+
+When you import your sprite sheet into a pokemon slot, you need to make sure to update two things:
+
+1. The animation XML
+1. The checkboxes on the pokemon page
+
+You can get all of this done from the pokemon page:
+
+<img src="https://user-images.githubusercontent.com/40903783/189523122-c42e32bc-632a-4c78-915b-57eee1b5beb0.png" width=500/>
+
+The exact timings of animations likely don't matter too much, so you probably won't need to modify the animation files, but rather just make sure to export and import the right ones.
+
+So essentially, it's as simple as:
+
+0. If the pokemon who's sprite your replacing already matches, you don't need to do anything
+1. Export an animation from a pokemon who's default sprite animation matches your imported sprite sheet
+2. Import that animation to the pokemon slot you put your sprite sheet in
+3. The checkboxes should be updated automatically when you import the animation, since this is stored in the XML for convenience, but you can double check they're correct - it's a good indicator that the animation you imported is correct.
+
+### Advanced details on animation xml files
+
+Like I said, you probably won't need to worry about this stuff, but it's here in case you do:
+
+- This file is used to specify the animation keyframes
+- XML can be opened and edited in a text editor
 - Work off of a pre-existing one to help understand what texture names to use.
 - You will see two animation libraries in the file. Not sure if the second one is used yet, and the second one is also very stripped down, not sure how they decide which texture to show, or if this is even used, but I've included it just in case.
 - There are two palettes for each pokemon "base_fix_f_pl" and "base_fix_b_pl". It's not actually consistent that they are used for back and front, and it seems the two palettes are always identical anyway, so ranseilink just generates a single palette and duplicates it.
-- I'm working on a [Previewer Application](https://github.com/Deijin27/pkmdl-previewer) to help you preview your sprite sheet and animations.
-
-Here is a guide to sprite creation if you'd like to add in your own custom sprites.
-
-[Pokemon Battle Sprite Creation Process](https://github.com/Deijin27/RanseiLink/wiki/Pokemon-Battle-Sprite-Creation-Process)
 
 ## Sprite sheet splitter plugin
 
-A plugin that may be useful to you is the 'Sprite Sheet Splitter' plugin. To use it:
+A plugin that may be useful to you is the 'Sprite Sheet Splitter' plugin. It splits a sprite sheet into a folder of all the component 32x32 frames, which may or may not be useful based on your design process.
+
+To use it:
 1. First export one of the pokemon battle model sprite sheets
 2. Run the plugin 'Sprite Sheet Splitter' and you will see a dialog
 3. Choose the option 'Split' and in the file picker locate the sprite sheet you just exported
