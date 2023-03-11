@@ -2,7 +2,7 @@ This will show you how to modify images with RanseiLink step by step.
 
 We will modify the sprite of the player to have a luscious moustache:
 
-![](https://i.imgur.com/bkXocPJ.png)
+<img src="https://i.imgur.com/bkXocPJ.png" width=300/>
 
 First, if not already, you will need to populate the default sprites in ranseilink
 
