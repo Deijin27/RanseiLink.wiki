@@ -36,17 +36,18 @@ This is shown on the player gender select screen
 
 A lot of these are empty placeholders, but if you scroll down you will see the spites used for things like shopkeepers
 
-### Warrior Battle Icon
+### Warrior Battle Icon / Kingdom Castle Icon
 
 ![0010](https://user-images.githubusercontent.com/40903783/224514014-ef422839-f14b-4eea-b58f-53ef7181e3b1.png)
 
 These are shown on the top screen during a battle
 
-### Warrior Army Icon
+### Warrior Army Icon / Kingdom Castle Icon
 
 ![0013](https://user-images.githubusercontent.com/40903783/224514097-74f980f3-a04c-4ddb-bff1-533c448e55d5.png)
+![0000  1](https://user-images.githubusercontent.com/40903783/224514416-95c07840-912b-4abb-afe8-5dab9e15399e.png)
 
-These little square icons are used in various places to give a compact representation of a warrior. e.g. The screen where you choose what warriors to bring to a battle, the warrior gallery list
+These little square icons are used in various places to give a compact representation of a warrior/kingdom/pokemon. e.g. The screen where you choose what warriors to bring to a battle, the gallery list etc.
 
 ### Warrior Full
 
