@@ -43,3 +43,5 @@ And now load up the rom and see the changes:
 <img src="https://i.imgur.com/bkXocPJ.png" width=300/>
 
 ***¡EXCELENTE!***
+
+[Back to the image editing guide](https://github.com/Deijin27/RanseiLink/wiki/Image-Editing-Guide)
