@@ -74,3 +74,7 @@ And then to rebuld a sprite sheet:
 1. When launching the plugin, instead select select 'Create'
 2. Then in the folder picker, choose the folder containing the sprites you want to put together into a sprite sheet
 3. On the configuration, once again the defaults are set up for pokemon battle sprite sheets, so just click 'Go' and the sprite sheet will be created
+
+---
+
+[Return to Image Editing Guide](https://github.com/Deijin27/RanseiLink/wiki/Image-Editing-Guide)
