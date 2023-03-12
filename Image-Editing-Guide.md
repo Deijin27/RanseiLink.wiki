@@ -29,7 +29,7 @@ These are what shows during battle when the warrior orders the pokemon to use an
 
 <img src="https://user-images.githubusercontent.com/40903783/224513829-0163fc84-4178-4b59-83a2-8337a30203ea.png" width=300/>
 
-These are the leader of the army image which slides in from the side of the screen during the intro of the battle along with the pokemon image
+These are the leader of the army image which slides in from the side of the screen during the intro of the battle along with the pokemon image (the position that it stops at can be adjusted, this functionality is not in a RanseiLink release yet).
 
 ### Game Intro Player
 
