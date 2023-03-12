@@ -43,7 +43,7 @@ This is shown on the player gender select screen
 
 A lot of these are empty placeholders, but if you scroll down you will see the spites used for things like shopkeepers
 
-### Warrior Battle Icon / Kingdom Castle Icon
+### Warrior Battle Icon
 
 ![0010](https://user-images.githubusercontent.com/40903783/224514014-ef422839-f14b-4eea-b58f-53ef7181e3b1.png)
 
