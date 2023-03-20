@@ -54,6 +54,9 @@ You can open the obj in blender `File > Import > Wavefront (.obj)`:
 
 The default settings should be correct, but make sure it says "split by objects"
 
+<img src="https://user-images.githubusercontent.com/40903783/226457022-d453758d-afbf-45ce-9ed0-01c3c9ba01f7.png" height=400/>
+
+
 Loaded correctly the scene should look like this.
 
 <img src="https://user-images.githubusercontent.com/40903783/187246548-63771143-688d-47f4-8250-0ebd894e3dc2.png" height=400/>
@@ -128,6 +131,9 @@ Make sure to save the image `Image > Save`, then we can export the model.
 The settings are once again very important.
 
 "Objects as OBJ objects"
+
+<img src="https://user-images.githubusercontent.com/40903783/226457363-b3802c7c-d6b1-4763-b493-ee2b02cb5dac.png" height=600/>
+
 
 You should see the obj and mtl files appear. The textures will be wherever those files were located originally, and wherever you saved your custom textures too. Be careful moving the obj file around, since these may be relative paths. You can easily open the mtl file in a text editor and see, and change if necessary.
 
