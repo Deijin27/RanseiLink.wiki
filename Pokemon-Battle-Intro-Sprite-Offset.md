@@ -38,17 +38,17 @@ which pokemon have which values: https://pastebin.com/kt1jCzzJ
 
 5 (causes the game to freeze)
 
-![5](https://github.com/Deijin27/RanseiLink/assets/40903783/d3c005e0-2799-4be9-be25-33cd8d4054b6)
-
 ---
 
 
 6 (the pokemon isn’t visible)
 
-![6](https://github.com/Deijin27/RanseiLink/assets/40903783/99c992a8-0a43-472c-b09b-a1c25bc76392)
+![5](https://github.com/Deijin27/RanseiLink/assets/40903783/d3c005e0-2799-4be9-be25-33cd8d4054b6)
 
 ---
 
 
 7 (weirdly back towards the middle again, between 0 and 1)
+
+![7](https://github.com/Deijin27/RanseiLink/assets/40903783/99c992a8-0a43-472c-b09b-a1c25bc76392)
 
