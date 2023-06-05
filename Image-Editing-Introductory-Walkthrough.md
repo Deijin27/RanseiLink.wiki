@@ -10,7 +10,7 @@ First, if not already, you will need to populate the default sprites in ranseili
 
 Click the 'Populate Graphics Defaults' button on the home screen, and provide it with an ***UNCHANGED ROM*** and it will extract the files it needs. These files are shared between all mods.
 
-Now, if you create a mod, and open it up you will see sprites in the 'Sprites' tab. In the drop down, select 'Warrior Full'
+Now, if you create a mod, and open it up you will see sprites in the 'Sprites' tab. In the drop down, select 'Warrior Large'
 
 ![](https://i.imgur.com/UIbz7WB.png)
 
