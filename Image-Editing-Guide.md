@@ -37,19 +37,19 @@ These are the leader of the army image which slides in from the side of the scre
 
 This is shown on the player gender select screen
 
-### Warrior Overworld Interact
+### Warrior XLarge
 
 ![0120](https://user-images.githubusercontent.com/40903783/224513980-ea64b1c8-e056-494f-948b-c3b1e6cd265f.png)
 
 A lot of these are empty placeholders, but if you scroll down you will see the spites used for things like shopkeepers
 
-### Warrior Battle Icon
+### Warrior Medium
 
 ![0010](https://user-images.githubusercontent.com/40903783/224514014-ef422839-f14b-4eea-b58f-53ef7181e3b1.png)
 
 These are shown on the top screen during a battle
 
-### Warrior Army Icon / Kingdom Castle Icon / Pokemon List Icon
+### Warrior Small / Kingdom Castle Icon / Pokemon Small
 
 ![0013](https://user-images.githubusercontent.com/40903783/224514097-74f980f3-a04c-4ddb-bff1-533c448e55d5.png)
 ![0000  1](https://user-images.githubusercontent.com/40903783/224514416-95c07840-912b-4abb-afe8-5dab9e15399e.png)
@@ -58,7 +58,7 @@ These are shown on the top screen during a battle
 
 These little square icons are used in various places to give a compact representation of a warrior/kingdom/pokemon. e.g. The screen where you choose what warriors to bring to a battle, the gallery list etc. There is one pokemon for left and right, because some are asymmetrical.
 
-### Warrior Full
+### Warrior Large
 
 ![0001  1](https://user-images.githubusercontent.com/40903783/224514236-1d7b87e4-872d-4d3a-91fe-f7664a22636f.png)
 
@@ -82,20 +82,20 @@ Just some nicely-drawn images that show up while on-screen text is describing so
 
 Fullscreen images that show up in various places, one of which is the background while conversations go on in the foreground.
 
-### Pokemon "Unknown"
+### Pokemon Medium
 
 ![0006](https://user-images.githubusercontent.com/40903783/224514846-ed5cf73b-c217-44ba-86da-c1e4ff30e45d.png)
 ![0006  1](https://user-images.githubusercontent.com/40903783/224514848-54fbfe2b-cbfe-4ac1-87fb-511896be117d.png)
 
 There is left and right because some pokemon are asymmetrical. They're called unknown just because I wasn't sure where in particular they were from in the game, and I just never updated the name. They appear in various places.
 
-### Pokemon Full
+### Pokemon Large
 
 ![0007](https://user-images.githubusercontent.com/40903783/224515010-c30d568b-2f42-4220-9bd5-3da3612a8c72.png)
 
 These are large drawings of pokemon in dynamic poses, used when a pokemon is evolving, and many other places. There is one for each pokemon.
 
-### Pokemon Conversation
+### Pokemon XLarge
 
 ![0004](https://user-images.githubusercontent.com/40903783/224515145-c1441217-9d88-4e1b-ac4c-b96137f185f5.png)
 
