@@ -10,6 +10,10 @@ The animations are drawn in reverse order, so the first one in the list is draw 
 
 ---
 
-Interesting bug in cragspur. If you look at the top when the shine animation plays, the top line gets covered by blue sky. This gif is taken from the previewer, but this is present and visible in the game.
+Interesting bug in cragspur. If you look at the top when the shine animation plays, the top line gets covered by blue sky.
 
-![cragspur_bug](https://github.com/Deijin27/RanseiLink/assets/40903783/a04c4188-d992-48ba-a252-5e4db1504cbe)
+![cragspur_bug](https://github.com/Deijin27/RanseiLink/assets/40903783/50f59202-c5ac-43ad-b910-accec295795a)
+
+In illusio on the floating building in the bottom left, there is a gold spire that sticks out to the right. The tip of that spire lags behind the rest for a few frames each cycle.
+
+![illusio_bug](https://github.com/Deijin27/RanseiLink/assets/40903783/4763b12c-b834-433a-ab80-6145b5dcf8f5)
