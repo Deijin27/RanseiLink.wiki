@@ -4,6 +4,40 @@ this functionality is not available in ranseilink yet.
 
 ---
 
+## Introduction
+
+You can edit various animated image sets in RanseiLink:
+
+- Kingdom Top-Screen
+- Kingdom Bottom-Screen
+- Kingdom Icon
+- Building Icon
+
+## How to Export Animations
+
+A prerequisite is to "Populate Graphics Defaults", which you can do from the home screen in RanseiLink if you haven't already.
+
+For the Kingdom animations, if you open a mod and navigate to the "Kingdom" tab, you will see a list of animations to be exported:
+
+<img src="https://github.com/Deijin27/RanseiLink/assets/40903783/4b657648-8a92-4d68-bfc3-56ea335742fa" width="400"/>
+
+There is three self explanatory buttons:
+
+- Export: prompts you to choose a location to export the animation to
+- Import: prompts you to choose an animation to import
+- Revert: Changes the animation in that slot back to its default
+
+On the left of one slot in the above image there's a green tick, this indicates that you have overwritten the animation in this slot.
+
+For Building animation, there is a similar thing on the "Building" page. 
+
+<img src="https://github.com/Deijin27/RanseiLink/assets/40903783/2e6d3531-e2fb-4674-8ff3-c5aa76c66cdd" width="400"/>
+
+Unlike for Kingdoms, this is independent of what Building you have selected since they are not tied directly to a building id. You use the number selector to choose which image to edit, and in the data of a building you choose which images to use for it. The little preview image is not the animation but the small still icon for that image slot, which you can edit on the "Sprites" tab.
+
+## How to Import Animations
+
+
 Nuance:
 
 The animations are drawn in reverse order, so the first one in the list is draw above the second one in the list and so on.
