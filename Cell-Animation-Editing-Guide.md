@@ -35,6 +35,10 @@ For Building animation, there is a similar thing on the "Building" page.
 
 Unlike for Kingdoms, this is independent of what Building you have selected since they are not tied directly to a building id. You use the number selector to choose which image to edit, and in the data of a building you choose which images to use for it. The little preview image is not the animation but the small still icon for that image slot, which you can edit on the "Sprites" tab, it's there purely to give you some extra visual indication of what slot you have selected.
 
+See shop uses slots 21, 22 and 23 icons, and this is both animated and still icons.
+<img scr="https://github.com/Deijin27/RanseiLink/assets/40903783/733933d0-ee58-4fa7-b969-4d090f969ca4" width="400"/>
+
+
 ## How to Edit Animations
 
 ### Basics
