@@ -16,4 +16,4 @@ Interesting bug in cragspur. If you look at the top when the shine animation pla
 
 In illusio on the floating building in the bottom left, there is a gold spire that sticks out to the right. The tip of that spire lags behind the rest for a few frames each cycle.
 
-![illusio_bug](https://github.com/Deijin27/RanseiLink/assets/40903783/4763b12c-b834-433a-ab80-6145b5dcf8f5)
+<image src="https://github.com/Deijin27/RanseiLink/assets/40903783/4763b12c-b834-433a-ab80-6145b5dcf8f5" width="400"/>
