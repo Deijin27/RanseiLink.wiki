@@ -13,7 +13,7 @@ You can edit various animated image sets in RanseiLink:
 - Kingdom Icon
 - Building Icon
 
-## How to Export Animations
+## How to Export and Import Animations
 
 A prerequisite is to "Populate Graphics Defaults", which you can do from the home screen in RanseiLink if you haven't already.
 
@@ -33,18 +33,28 @@ For Building animation, there is a similar thing on the "Building" page.
 
 <img src="https://github.com/Deijin27/RanseiLink/assets/40903783/2e6d3531-e2fb-4674-8ff3-c5aa76c66cdd" width="400"/>
 
-Unlike for Kingdoms, this is independent of what Building you have selected since they are not tied directly to a building id. You use the number selector to choose which image to edit, and in the data of a building you choose which images to use for it. The little preview image is not the animation but the small still icon for that image slot, which you can edit on the "Sprites" tab.
+Unlike for Kingdoms, this is independent of what Building you have selected since they are not tied directly to a building id. You use the number selector to choose which image to edit, and in the data of a building you choose which images to use for it. The little preview image is not the animation but the small still icon for that image slot, which you can edit on the "Sprites" tab, it's there purely to give you some extra visual indication of what slot you have selected.
 
-## How to Import Animations
+## How to Edit Animations
 
+### Basics
 
+### Kingdom Top-Screen
+
+### Kingdom Bottom-Screen
+
+### Kingdom Icon
+
+### Building Icon
+
+## 
 Nuance:
 
 The animations are drawn in reverse order, so the first one in the list is draw above the second one in the list and so on.
 
----
+## Interesting Bugs in Official Animations
 
-Interesting bug in cragspur. If you look at the top when the shine animation plays, the top line gets covered by blue sky.
+In Cragspur, if you look at the top when the shine animation plays, the top line gets covered by blue sky.
 
 <image src="https://github.com/Deijin27/RanseiLink/assets/40903783/50f59202-c5ac-43ad-b910-accec295795a" width="400"/>
 
