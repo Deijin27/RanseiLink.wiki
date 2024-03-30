@@ -134,14 +134,13 @@ The following is an (inaccurate) depiction showing borders of cells, this may he
 
 <img src="https://github.com/Deijin27/RanseiLink/assets/40903783/406f79e8-1fb1-4527-b52d-6ad6c2cd8be4" width="500"/>
 
-The width and height of cells must be one of a fixed set of choices. This is because within the format used in-game, they are not actually stored as numbers, but rather like this:
+The width and height of cells must be one of a fixed set of choices. This is because within the format used in-game, they are not actually stored as numbers, but rather as a "shape" and "scale":
 
-| Shape \\ Scale | Small | Medium | Large | XLarge |
-| --- | --- | --- | --- |
+|  | Small | Medium | Large | XLarge |
+| --- | --- | --- | --- | --- |
 | Square | 8x8 | 16x16 | 32x32 | 64x64 |
-| Wide |
-| Tall | 
-
+| Wide | 16x8 | 32x8 | 32x16 | 64x32 |
+| Tall | 8x16 | 8x32 | 16x32 | 32x64 |
 
 
 ### Kingdom Top-Screen
