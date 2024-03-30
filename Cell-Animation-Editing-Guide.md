@@ -82,6 +82,8 @@ The second section has each animation that plays, each of which has a name. Thes
   </animation_collection>
 ```
 
+For image types with arbitrary animation names and amounts, there's an annoying restriction that you can't have more separate animations than were originally in there for that slot. It causes stuff to break catastrophically making me think there's something hardcoded saying how many animations to expect in the file.
+
 The other section holds the "image" that a frame points to. The "name" of each can be whatever you want, so long the animation frames accurately point to one of those names. 
 
 - If the format is "OneImagePerBank", you will see one file for each "image" element, and the cells will specify position plus width and height where they are located within that file.
@@ -132,7 +134,15 @@ The following is an (inaccurate) depiction showing borders of cells, this may he
 
 <img src="https://github.com/Deijin27/RanseiLink/assets/40903783/406f79e8-1fb1-4527-b52d-6ad6c2cd8be4" width="500"/>
 
-For image types with arbitrary animation names and amounts, there's an annoying restriction that you can't have more separate animations than were originally in there for that slot. It causes stuff to break catastrophically making me think there's something hardcoded saying how many animations to expect in the file.
+The width and height of cells must be one of a fixed set of choices. This is because within the format used in-game, they are not actually stored as numbers, but rather like this:
+
+| Shape \\ Scale | Small | Medium | Large | XLarge |
+| --- | --- | --- | --- |
+| Square | 8x8 | 16x16 | 32x32 | 64x64 |
+| Wide |
+| Tall | 
+
+
 
 ### Kingdom Top-Screen
 
