@@ -53,84 +53,84 @@ When exporting you will get a folder like this:
 
 <img src="https://github.com/Deijin27/RanseiLink/assets/40903783/d3aca2d5-23ca-4a82-8845-71c272c547e8" width="500"/>
 
-In this example I've exported "OneImagePerBank", and this means multiple "cells" are merged into one image for convenience.
+In this example I've exported "OneImagePerBank", and this means multiple "cells" are merged into one image, which you may or may not find more convenient for editing.
 
 In the animation xml file you will find two sections:
 
-The second section has each animation that plays, each of which has a name. These cycle through a set of frames in **reverse** order (idk why), and each frame is held for the given duration of visual frames assuming 60fps.
+The second section has each animation that plays, each of which has a name. These cycle through a set of frames in **reverse** order (idk why), and each frame is held for the given duration of visual frames.
 
 ```xml
 <animation_collection>
     <animation name="reflection">
-      <frame image="3" duration="8" />
-      <frame image="2" duration="8" />
-      <frame image="1" duration="8" />
-      <frame image="0" duration="180" />
+      <frame cluster="cluster_3" duration="8" />
+      <frame cluster="cluster_2" duration="8" />
+      <frame cluster="cluster_1" duration="8" />
+      <frame cluster="cluster_0" duration="180" />
     </animation>
     <animation name="flag_r">
-      <frame image="4" duration="12" />
-      <frame image="5" duration="12" />
-      <frame image="6" duration="12" />
-      <frame image="7" duration="12" />
+      <frame cluster="cluster_4" duration="12" />
+      <frame cluster="cluster_5" duration="12" />
+      <frame cluster="cluster_6" duration="12" />
+      <frame cluster="cluster_7" duration="12" />
     </animation>
     <animation name="flag_l">
-      <frame image="8" duration="12" />
-      <frame image="9" duration="12" />
-      <frame image="10" duration="12" />
-      <frame image="11" duration="12" />
+      <frame cluster="cluster_8" duration="12" />
+      <frame cluster="cluster_9" duration="12" />
+      <frame cluster="cluster_10" duration="12" />
+      <frame cluster="cluster_11" duration="12" />
     </animation>
   </animation_collection>
 ```
 
 For image types with arbitrary animation names and amounts, there's an annoying restriction that you can't have more separate animations than were originally in there for that slot. It causes stuff to break catastrophically making me think there's something hardcoded saying how many animations to expect in the file.
 
-The other section holds the "image" that a frame points to. The "name" of each can be whatever you want, so long the animation frames accurately point to one of those names. 
+The other section holds the "cluster" that a frame points to. The "name" of each can be whatever you want, so long the animation frames accurately point to one of those names. 
 
-- If the format is "OneImagePerBank", you will see one file for each "image" element, and the cells will specify position plus width and height where they are located within that file.
+- If the format is "OneImagePerCluster", you will see one file for each "cluster" element, and the cells will specify position plus width and height where they are located within that file.
 - If the format is "OneImagePerCell", you will see one file for each "cell" element, and in this case the cells should only specify an x and y position, as the width and height is inferred from the size of the file.
 
 ```xml
-<cell_collection format="OneImagePerBank">
-    <image name="0" file="0000.png" />
-    <image name="1" file="0001.png">
+<cell_collection format="OneImagePerCluster">
+    <cluster name="cluster_0" file="0000.png" />
+    <cluster name="cluster_1" file="0001.png">
       <cell x="97" y="3" width="64" height="32" />
-    </image>
-    <image name="2" file="0002.png">
+    </cluster>
+    <cluster name="cluster_2" file="0002.png">
       <cell x="97" y="3" width="64" height="32" />
-    </image>
-    <image name="3" file="0003.png">
+    </cluster>
+    <cluster name="cluster_3" file="0003.png">
       <cell x="97" y="3" width="64" height="32" />
-    </image>
-    <image name="4" file="0004.png">
+    </cluster>
+    <cluster name="cluster_4" file="0004.png">
       <cell x="157" y="35" width="64" height="32" />
-    </image>
-    <image name="5" file="0005.png">
+    </cluster>
+    <cluster name="cluster_5" file="0005.png">
       <cell x="157" y="35" width="64" height="32" />
-    </image>
-    <image name="6" file="0006.png">
+    </cluster>
+    <cluster name="cluster_6" file="0006.png">
       <cell x="157" y="35" width="64" height="32" />
-    </image>
-    <image name="7" file="0007.png">
+    </cluster>
+    <cluster name="cluster_7" file="0007.png">
       <cell x="157" y="35" width="64" height="32" />
-    </image>
-    <image name="8" file="0008.png">
+    </cluster>
+    <cluster name="cluster_8" file="0008.png">
       <cell x="64" y="16" width="32" height="64" />
-    </image>
-    <image name="9" file="0009.png">
+    </cluster>
+    <cluster name="cluster_9" file="0009.png">
       <cell x="64" y="16" width="32" height="64" />
-    </image>
-    <image name="10" file="0010.png">
+    </cluster>
+    <cluster name="cluster_10" file="0010.png">
       <cell x="64" y="16" width="32" height="64" />
-    </image>
-    <image name="11" file="0011.png">
+    </cluster>
+    <cluster name="cluster_11" file="0011.png">
       <cell x="64" y="16" width="32" height="64" />
-    </image>
+    </cluster>
   </cell_collection>
 ```
 
-You can have multiple cell elements per image. These are drawn in reverse priority order, but theres typically little reason to make them overlap since they're always drawn simultaneously.
+A cluster is essentially a group of one or more cells which are always drawn at the same time. These are drawn in reverse priority order.
 
-The following is an (inaccurate) depiction showing borders of cells, this may help you visualise the idea of how it works, with each square representing a cell, and each color a bank.
+The following is a depiction showing borders of cells, this may help you visualise the idea of how it works, with each square representing a cell, and each color a cluster.
 
 <img src="https://github.com/Deijin27/RanseiLink/assets/40903783/406f79e8-1fb1-4527-b52d-6ad6c2cd8be4" width="500"/>
 
