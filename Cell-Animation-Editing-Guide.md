@@ -156,7 +156,7 @@ The width and height of cells must be one of a fixed set of choices. This is bec
 
 ### Kingdom Icon
 
-![image](https://github.com/user-attachments/assets/2502e85a-f217-4911-b2d6-4ff801360561)
+![image](https://github.com/user-attachments/assets/c8593616-0c5f-437a-aa45-5b0576f10c2b)
 
 ### Building Icon
 
