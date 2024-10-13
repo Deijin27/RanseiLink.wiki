@@ -57,7 +57,7 @@ In this example I've exported "OneImagePerBank", and this means multiple "cells"
 
 In the animation xml file you will find two sections:
 
-The second section has each animation that plays, each of which has a name. These cycle through a set of frames in **reverse** order (idk why), and each frame is held for the given duration of visual frames.
+The second section has each animation that plays, each of which has a name. These cycle through a set of frames in **reverse** order (i.e. the first one in the list is drawn on top of the second one, second on top of third, and so on), and each frame is held for the given duration of visual frames.
 
 ```xml
 <animation_collection>
@@ -145,19 +145,20 @@ The width and height of cells must be one of a fixed set of choices. This is bec
 
 ### Kingdom Top-Screen
 
+![Image](https://github.com/user-attachments/assets/b18635fc-830f-446e-a3d6-88c5e35dbbbd)
+
 ### Kingdom Bottom-Screen
 
-- Smaller allowed palette due to blank section
-- Some don't have animations
+![background](https://github.com/user-attachments/assets/b52ad710-dec2-4f8c-8280-1e32dad8344e)
+
+- The background image of these allows slightly less than the 256 color palette, because there's a blank section at the start that gets populated with some unknown information when the image gets loaded in-game.
+- Some of the kingdom slots don't support animation because the originals aren't animated, this would require adding new files to the file system which RanseiLink's file editor doesn't support yet.
 
 ### Kingdom Icon
 
+![image](https://github.com/user-attachments/assets/2502e85a-f217-4911-b2d6-4ff801360561)
+
 ### Building Icon
-
-## 
-Nuance:
-
-The animations are drawn in reverse order, so the first one in the list is draw above the second one in the list and so on.
 
 ## Interesting Bugs in Official Animations
 
