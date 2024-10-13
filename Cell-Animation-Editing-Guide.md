@@ -160,6 +160,8 @@ The width and height of cells must be one of a fixed set of choices. This is bec
 
 ### Building Icon
 
+![image](https://github.com/user-attachments/assets/02804a5f-75ef-4797-93d3-657cde18e1c5)
+
 ## Interesting Bugs in Official Animations
 
 In Cragspur, if you look at the top when the shine animation plays, the top line gets covered by blue sky.
