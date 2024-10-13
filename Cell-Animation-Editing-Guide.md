@@ -47,6 +47,19 @@ Based on what animation type you choose, you may have multiple export formats to
 
 ## How to Edit Animations
 
+This section goes into details of the exported xml file, but you won't have to edit manually, you can use the animation editor [RL-Animate](https://github.com/Deijin27/RL-Animate/releases/tag/v2.0-beta).
+
+Quick rundown on RL-Animate:
+
+- Put your exported folder next to the RL-Animate exe and run
+- Left and right arrow keys swap you between tabs
+- The X key acts as "Ok", kinda like A on a controller, and the Z key is "Back", kinda like B on a controller.
+- Go into edit move on a value with the X key, then use arrow keys to edit the value, Z exits edit mode.
+- Open context menu for more actions on list items with the S key.
+- Swap between displaying all animations at once, and only the selected animation with the A key
+- Save changes to the file with the Q key.
+- All controls subject to change.
+
 ### Basics
 
 When exporting you will get a folder like this:
