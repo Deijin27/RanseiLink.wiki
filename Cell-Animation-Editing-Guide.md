@@ -1,6 +1,6 @@
 !! WARNING THIS IS A DRAFT !!
 
-this functionality is not available in ranseilink yet.
+this functionality isnonly available in RanseiLink 6.0-beta
 
 ---
 
