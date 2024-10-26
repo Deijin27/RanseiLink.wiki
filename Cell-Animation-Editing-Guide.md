@@ -154,6 +154,8 @@ The width and height of cells must be one of a fixed set of choices. This is bec
 
 ![Image](https://github.com/user-attachments/assets/b18635fc-830f-446e-a3d6-88c5e35dbbbd)
 
+- These come paired with a still-image variant on the Sprites page. This is used in certain places in the game where they want the background and animated parts without playing the animation.
+
 ### Kingdom Bottom-Screen
 
 ![background](https://github.com/user-attachments/assets/b52ad710-dec2-4f8c-8280-1e32dad8344e)
@@ -165,9 +167,15 @@ The width and height of cells must be one of a fixed set of choices. This is bec
 
 ![image](https://github.com/user-attachments/assets/c8593616-0c5f-437a-aa45-5b0576f10c2b)
 
+- When editing these you should leave the animations names the same, but you can edit the frames all you want to achieve the animation. See ones like ignis and fontaine for examples of animated icons. You don't have to animate them though, aurora is an example of one without animation.
+- These have a small 16 color palette so it's recommended to take care wheen creating your images rather than relying on automatic palette simplification
+
 ### Building Icon
 
 ![image](https://github.com/user-attachments/assets/02804a5f-75ef-4797-93d3-657cde18e1c5)
+
+- This is very similar to the kingdom icons, but it's a bit bigger so the main image is split into 4 cells.
+- You can find the smaller icon variants, which are not animated, on the sprites page.
 
 ## Interesting Bugs in Official Animations
 
