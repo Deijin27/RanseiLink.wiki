@@ -41,7 +41,7 @@ Based on what animation type you choose, you may have multiple export formats to
 
 ## How to Edit Animations
 
-This section goes into details of the exported xml file, but you won't have to edit manually, you can use the animation editor [RL-Animate](https://github.com/Deijin27/RL-Animate/releases/tag/v2.0-beta).
+This section goes into details of the exported xml file, but you won't have to edit manually, you can use the animation editor [RL-Animate](https://github.com/Deijin27/RL-Animate).
 
 Quick rundown on RL-Animate:
 
