@@ -1,9 +1,3 @@
-!! WARNING THIS IS A DRAFT !!
-
-this functionality is only available in RanseiLink 6.0-beta
-
----
-
 ## Introduction
 
 You can edit various animated image sets in RanseiLink:
